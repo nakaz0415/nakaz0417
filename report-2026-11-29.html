@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>米国市場 モーニングレポート | 2026.11.29</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f3ea;--fg:#1a2230;--primary:#21344f;--accent:#b5472a;--border:#d6cfc4;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font-family:'Noto Sans JP',sans-serif;line-height:1.75}
+a{color:var(--accent)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:var(--primary);color:#fff}
+.head-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;padding:28px 0 22px;flex-wrap:wrap}
+.brand { font-family: 'Noto Sans JP', sans-serif; font-weight: 900; font-size: 34px; letter-spacing: 0.04em; line-height: 1.1; }
+.brand .accent { color: #d9a17a; font-weight: 700; }
+.brand-sub { font-size: 11px; letter-spacing: 0.35em; margin-top: 8px; color: rgba(255,255,255,0.65); text-transform: uppercase; }
+.dateline { text-align: right; font-size: 12px; letter-spacing: 0.18em; color: rgba(255,255,255,0.85); }
+.dateline .big { font-family: 'Noto Sans JP', sans-serif; font-size: 24px; font-weight: 700; display: block; letter-spacing: 0.04em; margin-bottom: 4px; }
+.ticker-bar { overflow: hidden; white-space: nowrap; background: rgba(0,0,0,0.25); padding: 9px 0; }
+.ticker-inner { display: inline-block; animation: ticker 32s linear infinite; }
+.ticker-inner span { display: inline-block; margin: 0 38px; font-size: 12px; letter-spacing: 0.07em; color: rgba(255,255,255,0.88); }
+.ticker-inner span .tick-label { color: rgba(255,255,255,0.5); margin-right: 6px; }
+.tick-up { color: #5cd47b; font-weight: 700; }
+.tick-down { color: #f27a6c; font-weight: 700; }
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.hero{height:340px;background:linear-gradient(135deg,#21344f 0%,#2e4a6e 60%,#b5472a 140%);color:#fff;display:flex;align-items:center}
+.hero .kicker{font-size:12px;letter-spacing:.3em;color:#d9a17a;font-weight:700}
+.hero h1{font-size:34px;font-weight:900;line-height:1.35;margin:12px 0 14px;max-width:820px}
+.hero p{font-size:15px;color:rgba(255,255,255,.82);max-width:760px}
+canvas.wave{display:block;width:100%;height:80px}
+section{padding:44px 0}
+.sec-title{font-size:13px;letter-spacing:.3em;color:var(--accent);font-weight:700;margin-bottom:6px;text-transform:uppercase}
+h2{font-size:24px;font-weight:900;color:var(--primary);margin-bottom:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:#fff;border:1px solid var(--border);border-radius:10px;padding:22px}
+.card h3{font-size:16px;color:var(--primary);margin-bottom:8px;font-weight:700}
+.card p{font-size:14px}
+.lead{display:grid;grid-template-columns:2fr 1fr;gap:28px}
+.lead-body p{margin-bottom:14px;font-size:15px}
+.watch{background:var(--primary);color:#fff;border-radius:10px;padding:22px}
+.watch h3{color:#d9a17a;font-size:15px;letter-spacing:.1em;margin-bottom:10px}
+.watch li{font-size:14px;margin:0 0 8px 18px}
+.asset .label{font-size:12px;letter-spacing:.15em;color:#6b7280}
+.asset .val{font-size:26px;font-weight:900;color:var(--primary);margin:4px 0}
+.up{color:#1f8a4c;font-weight:700}.down{color:var(--accent);font-weight:700}
+.asset .note{font-size:12px;color:#555}
+.stock .tk{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:2px 10px;border-radius:4px;margin-bottom:8px}
+.short{background:var(--primary);color:#fff}
+.short h2{color:#fff}
+.short li{font-size:15px;margin:0 0 12px 20px}
+.refs li{font-size:13px;margin:0 0 6px 18px;word-break:break-all}
+footer{background:var(--primary);color:rgba(255,255,255,.8);text-align:center;padding:34px 20px;font-size:13px}
+.foot-brand{font-weight:900;font-size:20px;color:#fff;margin-bottom:10px}
+footer a{color:#d9a17a}
+@media(max-width:860px){.grid3,.grid4,.lead{grid-template-columns:1fr}.hero h1{font-size:24px}.brand{font-size:26px}.dateline{text-align:left}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap head-top">
+  <div><div class="brand">米国市場 <span class="accent">モーニングレポート</span></div><div class="brand-sub">U.S. Markets Morning Edition · Curated by AI Research</div></div>
+  <div class="dateline"><span class="big">2026年11月29日(日)</span>前営業日：2026年11月27日(金)終値ベース（短縮取引）</div>
+ </div>
+ <div class="ticker-bar"><div class="ticker-inner">
+  <span><span class="tick-label">S&amp;P500</span>7,297.49 <span class="tick-up">+1.60%</span></span>
+  <span><span class="tick-label">NASDAQ</span>24,129.50 <span class="tick-up">+2.30%</span></span>
+  <span><span class="tick-label">DOW</span>50,774.94 <span class="tick-up">+1.18%</span></span>
+  <span><span class="tick-label">US 2Y</span>4.72% <span class="tick-down">▲上昇</span></span>
+  <span><span class="tick-label">US 10Y</span>4.94% <span class="tick-down">+8bp</span></span>
+  <span><span class="tick-label">US 30Y</span>5.33% <span class="tick-down">▲上昇</span></span>
+  <span><span class="tick-label">JGB 10Y</span>2.640% <span class="tick-down">▲上昇</span></span>
+  <span><span class="tick-label">WTI</span>$83.08 <span class="tick-down">-0.72%</span></span>
+  <span><span class="tick-label">VIX</span>23.81 <span class="tick-up">-11.2%</span></span>
+  <span><span class="tick-label">SNDK</span><span class="tick-up">+16%</span></span>
+  <span><span class="tick-label">AMZN</span>$254.12 <span class="tick-up">+4.0%</span></span>
+  <span><span class="tick-label">TSLA</span>$400.00 <span class="tick-up">+5.2%</span></span>
+  <span><span class="tick-label">S&amp;P500</span>7,297.49 <span class="tick-up">+1.60%</span></span>
+  <span><span class="tick-label">NASDAQ</span>24,129.50 <span class="tick-up">+2.30%</span></span>
+  <span><span class="tick-label">DOW</span>50,774.94 <span class="tick-up">+1.18%</span></span>
+  <span><span class="tick-label">US 2Y</span>4.72% <span class="tick-down">▲上昇</span></span>
+  <span><span class="tick-label">US 10Y</span>4.94% <span class="tick-down">+8bp</span></span>
+  <span><span class="tick-label">US 30Y</span>5.33% <span class="tick-down">▲上昇</span></span>
+  <span><span class="tick-label">JGB 10Y</span>2.640% <span class="tick-down">▲上昇</span></span>
+  <span><span class="tick-label">WTI</span>$83.08 <span class="tick-down">-0.72%</span></span>
+  <span><span class="tick-label">VIX</span>23.81 <span class="tick-up">-11.2%</span></span>
+  <span><span class="tick-label">SNDK</span><span class="tick-up">+16%</span></span>
+  <span><span class="tick-label">AMZN</span>$254.12 <span class="tick-up">+4.0%</span></span>
+  <span><span class="tick-label">TSLA</span>$400.00 <span class="tick-up">+5.2%</span></span>
+ </div></div>
+</header>
+
+<div class="hero"><div class="wrap">
+ <div class="kicker">WEEKEND EDITION · LEAD</div>
+ <h1>AI・半導体主導で週間5％超の急反発　S&amp;P500は2025年4月以来の好週間</h1>
+ <p>感謝祭明けの短縮取引でもリスクオンが継続。主要3指数は揃って上昇し、VIXは23台へ低下。一方で長期金利は4.9％台へ上昇し、12月FOMCでの利上げ観測が重しとして残る。</p>
+</div></div>
+
+<canvas id="wave1" class="wave"></canvas>
+
+<section><div class="wrap">
+ <div class="sec-title">Quick Reading</div><h2>3分でつかむ今週末のポイント</h2>
+ <div class="grid3">
+  <div class="card"><h3>週間で大幅反発</h3><p>週間でS&amp;P500 +5.6％、ダウ +5.5％（2022年以来の好週間）、ナスダック +6.7％、ラッセル2000 +6.5％。ただし11月月間ではS&amp;P500が約-3.7％と依然マイナス圏。</p></div>
+  <div class="card"><h3>メモリー株が主役</h3><p>サンディスク（SNDK）が約16％急騰しS&amp;P500上昇率首位。マイクロン、WDC、シーゲイト、マーベルも7％超高と、半導体・ストレージ株が総じて反発。</p></div>
+  <div class="card"><h3>金利は上昇基調</h3><p>米10年債は4.94％（前日4.86％）へ上昇、30年債は5.33％。2年債は約4.72％で、10年-2年スプレッドは約0.22％と2月以来の水準まで縮小。</p></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="sec-title">Lead Story</div><h2>短縮取引でも買い優勢、全11セクターが上昇</h2>
+ <div class="lead">
+  <div class="lead-body">
+   <p>11月27日（金）の米国株式市場は午後1時（米東部時間）までの短縮取引。S&amp;P500は前営業日比+114.71ポイント（+1.60％）の7,297.49、ナスダック総合は+2.30％の24,129.50、ダウ平均は+591.99ドル（+1.18％）の50,774.94で取引を終えた。S&amp;P500の全11セクターが上昇し、一般消費財（約+2.6％）が牽引した。</p>
+   <p>上昇の中心はAI・半導体関連。サンディスクが約16％高、コヒレントが約14％高、ルメンタムが約8％高、デルが約7％高と、データセンター向けのハード関連が軒並み買われた。インテル、AMDは約5％高、ブロードコムは約4％高。エヌビディアは当日+0.8％の150.49ドルと小幅にとどまったが、週間では約20％上昇したと報じられている。ブラックフライデー商戦への期待からアマゾン（+4.0％）、テスラ（+5.2％）も上昇した。</p>
+   <p>一方、債券市場では利回りが幅広い年限で6〜8bp上昇。CMEフェドウォッチ等では12月FOMCでの25bp利上げが織り込まれており、来年3月までに2回の利上げが意識されている。株価の戻りが続く中でも、金利上昇とインフレ指標の上振れがリスク要因として残る。</p>
+  </div>
+  <div class="watch"><h3>TODAY'S WATCH</h3><ul>
+   <li>11/29：OPEC+閣僚会合（産油方針）</li>
+   <li>12/1：ISM製造業景況指数・JOLTS求人</li>
+   <li>12/2：セールスフォース決算</li>
+   <li>12/4：11月雇用統計</li>
+   <li>12/8-9：FOMC（利上げ観測）</li>
+  </ul></div>
+ </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+ <div class="sec-title">Assets</div><h2>主要アセット</h2>
+ <div class="grid4">
+  <div class="card asset"><div class="label">S&amp;P 500</div><div class="val">7,297.49</div><div class="up">+1.60%</div><div class="note">週間 +5.6% / 11月 約-3.7%</div></div>
+  <div class="card asset"><div class="label">NASDAQ</div><div class="val">24,129.50</div><div class="up">+2.30%</div><div class="note">週間 +6.7% / 11月 約-5.1%</div></div>
+  <div class="card asset"><div class="label">WTI 原油</div><div class="val">$83.08</div><div class="down">-0.72%</div><div class="note">OPEC+会合を前に軟調、週間でも小幅安</div></div>
+  <div class="card asset"><div class="label">米10年債</div><div class="val">4.94%</div><div class="down">+8bp</div><div class="note">2Y 4.72% / 30Y 5.33% / JGB10Y 2.640%</div></div>
+ </div>
+</div></section>
+
+<canvas id="wave2" class="wave"></canvas>
+
+<section style="background:var(--primary);color:#fff;padding-top:20px"><div class="wrap">
+ <div class="sec-title" style="color:#d9a17a">Finance Focus</div><h2 style="color:#fff">注目株3銘柄</h2>
+ <div class="grid3" style="color:var(--fg)">
+  <div class="card stock"><span class="tk">SNDK</span><h3>サンディスク　約+16％</h3><p>メモリー需要の回復期待でS&amp;P500上昇率首位。ただし10月末比では依然として約4割安の水準で、反発の持続性が焦点。</p></div>
+  <div class="card stock"><span class="tk">AMZN</span><h3>アマゾン　+4.0％（$254.12）</h3><p>ブラックフライデー商戦の好調観測を背景に買われ、一般消費財セクターの上昇を牽引。年末商戦の売上データに注目。</p></div>
+  <div class="card stock"><span class="tk">NVDA</span><h3>エヌビディア　+0.8％（$150.49）</h3><p>週間では約20％の大幅反発と報じられる一方、10月初旬の高値からは約37％下落した水準。AI相場の方向性を占う中心銘柄。</p></div>
+ </div>
+</div></section>
+
+<canvas id="wave3" class="wave"></canvas>
+
+<section class="short"><div class="wrap">
+ <div class="sec-title" style="color:#d9a17a">Short Version</div><h2>要点まとめ</h2>
+ <ul>
+  <li>11/27の短縮取引で主要3指数が上昇。S&amp;P500 +1.60％、ナスダック +2.30％、ダウ +1.18％。</li>
+  <li>週間ではS&amp;P500が+5.6％と2025年4月以来の好成績、ダウは2022年以来の好週間。</li>
+  <li>メモリー・半導体株が主導し、サンディスクは約16％高。全11セクターが上昇。</li>
+  <li>米10年債は4.94％、30年債は5.33％に上昇。12月FOMCでの利上げ観測が続く。</li>
+  <li>VIXは23.81へ低下（週間で約-34％）。WTIは83ドル台で軟調、OPEC+会合に注目。</li>
+ </ul>
+</div></section>
+
+<canvas id="wave4" class="wave"></canvas>
+
+<section class="refs"><div class="wrap">
+ <div class="sec-title">References</div><h2>参照情報</h2>
+ <ul>
+  <li><a href="https://thecompanychronicle.com/story/stocks-close-sp500-up-1-6-percent-nasdaq-up-2-3-percent-vix-24-half-day-november-27-2026">The Company Chronicle：Stocks close, S&amp;P 500 gains 1.6% and Nasdaq 2.3% in a half-day</a></li>
+  <li><a href="https://finance.yahoo.com/markets/stocks/articles/stock-market-today-major-indexes-140450439.html">Yahoo Finance / Investopedia：Markets News, Nov. 27, 2026</a></li>
+  <li><a href="https://finance.yahoo.com/markets/currencies/articles/weekly-spread-shaped-us-treasury-235226152.html">Yahoo Finance：The Weekly Spread（米国債利回り）</a></li>
+  <li><a href="https://www.alainguillot.com/weekly-stock-market-recap-u-s-and-canada-november-23-27-2026/">Alain Guillot：Weekly Stock Market Recap Nov 23–27, 2026</a></li>
+  <li><a href="https://stockmarketwatch.com/indices/dowjones/reports/week-of-november-23-2026">StockMarketWatch：Dow Jones This Week Nov 23–27, 2026</a></li>
+  <li><a href="https://www.nikkei.com/article/DGXZQOFL275LM0X21C26A1000000/">日本経済新聞：債券15時 長期金利、2.640%に上昇</a></li>
+ </ul>
+</div></section>
+
+<footer>
+ <div class="foot-brand">米国市場 モーニングレポート</div>
+ <p>本レポートは公開情報をもとにしたAI生成レポートであり、投資助言ではありません。</p>
+ <p style="margin:8px 0 14px">Powered by Cowork · <a href="https://nakaz0415.github.io/nakaz0417/archive.html">Past Reports</a></p>
+ <img src="https://visitor-badge.laobi.icu/badge?page_id=nakaz0415.nakaz0417&left_color=%2321344f&right_color=%23b5472a&left_text=Total%20Visitors" alt="visitors">
+</footer>
+
+<script>
+(function() {
+  const configs = [
+    { id: 'wave1', color1: '#21344f', color2: '#f7f3ea', freq: 0.018, amp: 28, speed: 0.012, phase: 0 },
+    { id: 'wave2', color1: '#f7f3ea', color2: '#21344f', freq: 0.022, amp: 24, speed: 0.009, phase: 1.5 },
+    { id: 'wave3', color1: '#21344f', color2: '#f7f3ea', freq: 0.016, amp: 30, speed: 0.014, phase: 3.0 },
+    { id: 'wave4', color1: '#f7f3ea', color2: '#21344f', freq: 0.020, amp: 26, speed: 0.011, phase: 4.5 },
+  ];
+  configs.forEach(cfg => {
+    const canvas = document.getElementById(cfg.id);
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    let t = 0, rafId = null, active = false;
+    function resize() { canvas.width = canvas.offsetWidth || window.innerWidth; canvas.height = canvas.offsetHeight || 80; }
+    function draw() {
+      if (!active) return;
+      resize();
+      const w = canvas.width, h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = cfg.color1; ctx.fillRect(0, 0, w, h / 2);
+      ctx.beginPath(); ctx.moveTo(0, h / 2);
+      for (let x = 0; x <= w; x++) {
+        const y = h / 2 + Math.sin(x * cfg.freq + t + cfg.phase) * cfg.amp + Math.sin(x * cfg.freq * 1.7 + t * 0.8 + cfg.phase) * (cfg.amp * 0.4);
+        ctx.lineTo(x, y);
+      }
+      ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath();
+      ctx.fillStyle = cfg.color2; ctx.fill();
+      t += cfg.speed; rafId = requestAnimationFrame(draw);
+    }
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting && !active) { active = true; draw(); }
+        else if (!e.isIntersecting) { active = false; if (rafId) cancelAnimationFrame(rafId); }
+      });
+    }, { threshold: 0.01 });
+    obs.observe(canvas);
+    window.addEventListener('resize', resize);
+    resize();
+  });
+})();
+</script>
+</body>
+</html>
