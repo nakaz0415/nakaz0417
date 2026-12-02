@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>米国市場 モーニングレポート | 2026.12.03</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#f7f3ea; --fg:#1a2230; --primary:#21344f; --accent:#b5472a; --border:#d6cfc4; --muted:#5d6675; --up:#2f8a4a; --down:#b5472a; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Noto Sans JP', sans-serif; background: var(--bg); color: var(--fg); line-height: 1.8; -webkit-font-smoothing: antialiased; }
+a { color: var(--accent); }
+.container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+.site-header { background: var(--primary); color: #fff; }
+.header-top { padding: 30px 0 24px; }
+.header-flex { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
+.brand { font-family: 'Noto Sans JP', sans-serif; font-weight: 900; font-size: 34px; letter-spacing: 0.04em; line-height: 1.1; }
+.brand .accent { color: #d9a17a; font-weight: 700; }
+.brand-sub { font-size: 11px; letter-spacing: 0.35em; margin-top: 8px; color: rgba(255,255,255,0.65); text-transform: uppercase; }
+.dateline { text-align: right; font-size: 12px; letter-spacing: 0.18em; color: rgba(255,255,255,0.85); }
+.dateline .big { font-family: 'Noto Sans JP', sans-serif; font-size: 24px; font-weight: 700; display: block; letter-spacing: 0.04em; margin-bottom: 4px; }
+
+.ticker-bar { overflow: hidden; white-space: nowrap; background: rgba(0,0,0,0.25); padding: 9px 0; }
+.ticker-inner { display: inline-block; animation: ticker 32s linear infinite; }
+.ticker-inner span { display: inline-block; margin: 0 38px; font-size: 12px; letter-spacing: 0.07em; color: rgba(255,255,255,0.88); }
+.ticker-inner span .tick-label { color: rgba(255,255,255,0.5); margin-right: 6px; }
+.tick-up { color: #5cd47b; font-weight: 700; }
+.tick-down { color: #f27a6c; font-weight: 700; }
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+.hero { height: 340px; position: relative; overflow: hidden; color: #fff;
+  background:
+    radial-gradient(circle at 82% 30%, rgba(217,161,122,0.35), transparent 45%),
+    linear-gradient(120deg, #182840 0%, #21344f 45%, #3b4f6b 75%, #b5472a 140%); }
+.hero::before { content: ""; position: absolute; inset: 0;
+  background-image: linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+  background-size: 48px 48px; }
+.hero svg.chart { position: absolute; right: 0; bottom: 0; width: 60%; height: 70%; opacity: 0.35; }
+.hero .container { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: center; }
+.hero .kicker { font-size: 12px; letter-spacing: 0.3em; color: #d9a17a; font-weight: 700; margin-bottom: 12px; }
+.hero h1 { font-size: 34px; font-weight: 900; line-height: 1.35; max-width: 760px; }
+.hero p { margin-top: 14px; max-width: 640px; color: rgba(255,255,255,0.82); font-size: 15px; }
+
+canvas.wave { display: block; width: 100%; height: 80px; }
+
+section { padding: 56px 0; }
+.sec-label { font-size: 11px; letter-spacing: 0.35em; color: var(--accent); font-weight: 700; text-transform: uppercase; }
+.sec-title { font-size: 26px; font-weight: 900; color: var(--primary); margin: 6px 0 26px; padding-bottom: 12px; border-bottom: 2px solid var(--primary); }
+
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.card { background: #fffdf8; border: 1px solid var(--border); border-radius: 6px; padding: 22px; }
+.qr-num { font-size: 36px; font-weight: 900; color: var(--accent); line-height: 1; }
+.card h3 { font-size: 17px; color: var(--primary); margin: 10px 0 8px; line-height: 1.5; }
+.card p { font-size: 14px; color: var(--muted); }
+
+.lead-wrap { display: grid; grid-template-columns: 2fr 1fr; gap: 36px; }
+.lead-body h2 { font-size: 24px; font-weight: 900; color: var(--primary); line-height: 1.5; margin-bottom: 16px; }
+.lead-body p { margin-bottom: 16px; font-size: 15.5px; }
+.watch { background: var(--primary); color: #fff; border-radius: 6px; padding: 24px; align-self: start; }
+.watch h4 { font-size: 13px; letter-spacing: 0.25em; color: #d9a17a; margin-bottom: 14px; }
+.watch ul { list-style: none; }
+.watch li { padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.15); font-size: 14px; }
+.watch li:last-child { border-bottom: none; }
+.watch li b { display: block; color: #fff; font-size: 13px; }
+.watch li span { color: rgba(255,255,255,0.75); font-size: 13px; }
+
+.asset { text-align: left; }
+.asset .name { font-size: 12px; letter-spacing: 0.15em; color: var(--muted); font-weight: 700; }
+.asset .val { font-size: 28px; font-weight: 900; color: var(--primary); margin: 6px 0 2px; }
+.asset .chg { font-size: 14px; font-weight: 700; }
+.asset .note { font-size: 12.5px; color: var(--muted); margin-top: 8px; }
+.up { color: var(--up); } .down { color: var(--down); }
+
+.dark { background: var(--primary); color: #fff; }
+.focus .ticker-sym { font-size: 12px; letter-spacing: 0.2em; color: var(--accent); font-weight: 700; }
+.focus .move { font-size: 26px; font-weight: 900; }
+.focus .tag { display: inline-block; font-size: 11px; padding: 2px 8px; border: 1px solid var(--border); border-radius: 20px; color: var(--muted); margin-top: 10px; }
+
+.short .sec-title { color: #fff; border-color: rgba(255,255,255,0.4); }
+.short .sec-label { color: #d9a17a; }
+.short ol { list-style: none; counter-reset: s; }
+.short li { counter-increment: s; position: relative; padding: 14px 0 14px 52px; border-bottom: 1px solid rgba(255,255,255,0.14); font-size: 15px; }
+.short li::before { content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: 12px; font-size: 22px; font-weight: 900; color: #d9a17a; }
+
+.refs ul { list-style: none; columns: 2; column-gap: 32px; }
+.refs li { font-size: 13.5px; padding: 6px 0; break-inside: avoid; border-bottom: 1px dotted var(--border); }
+.refs a { text-decoration: none; }
+.refs a:hover { text-decoration: underline; }
+
+.site-footer { background: var(--primary); color: rgba(255,255,255,0.75); padding: 34px 0 40px; text-align: center; font-size: 13px; }
+.foot-brand { font-weight: 900; font-size: 20px; color: #fff; letter-spacing: 0.04em; margin-bottom: 8px; }
+.site-footer a { color: #d9a17a; }
+
+@media (max-width: 860px) {
+  .grid3, .lead-wrap { grid-template-columns: 1fr; }
+  .grid4 { grid-template-columns: repeat(2, 1fr); }
+  .refs ul { columns: 1; }
+  .hero h1 { font-size: 25px; }
+  .brand { font-size: 26px; }
+  .dateline { text-align: left; }
+}
+@media (max-width: 480px) { .grid4 { grid-template-columns: 1fr; } .container { padding: 0 16px; } }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-top">
+    <div class="container header-flex">
+      <div>
+        <div class="brand">米国市場 <span class="accent">モーニングレポート</span></div>
+        <div class="brand-sub">U.S. Markets Morning Edition &middot; Curated by AI Research</div>
+      </div>
+      <div class="dateline">
+        <span class="big">2026年12月3日(木)</span>
+        前営業日 12月2日(水) 終値ベース
+      </div>
+    </div>
+  </div>
+  <div class="ticker-bar">
+    <div class="ticker-inner">
+      <span><span class="tick-label">S&amp;P 500</span><span class="tick-down">-0.04%</span></span>
+      <span><span class="tick-label">NASDAQ</span><span class="tick-down">-0.45%</span></span>
+      <span><span class="tick-label">DOW</span><span class="tick-up">+0.63%</span></span>
+      <span><span class="tick-label">US 2Y</span>4.87%</span>
+      <span><span class="tick-label">US 10Y</span>5.08%</span>
+      <span><span class="tick-label">US 30Y</span>5.43%</span>
+      <span><span class="tick-label">JGB 10Y</span>2.72%</span>
+      <span><span class="tick-label">WTI</span><span class="tick-up">$87.42</span></span>
+      <span><span class="tick-label">VIX</span>18.36</span>
+      <span><span class="tick-label">NVDA</span><span class="tick-down">-3.2%</span></span>
+      <span><span class="tick-label">MDB</span><span class="tick-down">-19.4%</span></span>
+      <span><span class="tick-label">CRM (時間外)</span><span class="tick-down">-9%</span></span>
+      <span><span class="tick-label">S&amp;P 500</span><span class="tick-down">-0.04%</span></span>
+      <span><span class="tick-label">NASDAQ</span><span class="tick-down">-0.45%</span></span>
+      <span><span class="tick-label">DOW</span><span class="tick-up">+0.63%</span></span>
+      <span><span class="tick-label">US 2Y</span>4.87%</span>
+      <span><span class="tick-label">US 10Y</span>5.08%</span>
+      <span><span class="tick-label">US 30Y</span>5.43%</span>
+      <span><span class="tick-label">JGB 10Y</span>2.72%</span>
+      <span><span class="tick-label">WTI</span><span class="tick-up">$87.42</span></span>
+      <span><span class="tick-label">VIX</span>18.36</span>
+      <span><span class="tick-label">NVDA</span><span class="tick-down">-3.2%</span></span>
+      <span><span class="tick-label">MDB</span><span class="tick-down">-19.4%</span></span>
+      <span><span class="tick-label">CRM (時間外)</span><span class="tick-down">-9%</span></span>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <svg class="chart" viewBox="0 0 600 240" preserveAspectRatio="none" aria-hidden="true">
+    <polyline fill="none" stroke="#d9a17a" stroke-width="3" points="0,180 50,165 100,172 150,140 200,150 250,120 300,128 350,96 400,110 450,80 500,92 550,70 600,84"/>
+    <polyline fill="none" stroke="#ffffff" stroke-width="2" points="0,120 50,110 100,128 150,118 200,146 250,138 300,160 350,150 400,176 450,168 500,190 550,182 600,200"/>
+  </svg>
+  <div class="container">
+    <div class="kicker">TODAY'S HEADLINE</div>
+    <h1>ハイテク売り・ディフェンシブ買い ― ダウ反発もナスダック続落、10年債は5%台を維持</h1>
+    <p>半導体・AI株から医薬品・公益・生活必需品へ資金がシフト。S&amp;P500はほぼ横ばい。12月8〜9日のFOMCでの利上げ観測が根強く、市場は金曜の雇用統計を待つ展開。</p>
+  </div>
+</div>
+
+<canvas id="wave1" class="wave"></canvas>
+
+<section>
+  <div class="container">
+    <div class="sec-label">Quick Reading</div>
+    <h2 class="sec-title">今日の3大ポイント</h2>
+    <div class="grid3">
+      <div class="card">
+        <div class="qr-num">01</div>
+        <h3>指数は「ねじれ」― ダウ+0.63%、ナスダック-0.45%</h3>
+        <p>ヘルスケア(XLV +1.7%)・公益(+1.4%)・生活必需品(+1.3%)が上昇を主導。一方でテック(XLK -0.9%)、半導体ETF(SMH -2.5%)が下落し、S&amp;P500は-0.04%と横ばいで引けた。</p>
+      </div>
+      <div class="card">
+        <div class="qr-num">02</div>
+        <h3>利上げ観測が金利を下支え ― 米10年債5.08%</h3>
+        <p>11月ADP民間雇用は+7.6万人とほぼ予想並み。CME FedWatchでは12月会合での0.25%利上げ（4.00〜4.25%へ）確率が約9割。2年債4.87%、30年債5.43%と全年限で高水準が続く。</p>
+      </div>
+      <div class="card">
+        <div class="qr-num">03</div>
+        <h3>決算で明暗 ― MongoDB急落、Snowflakeは時間外で上昇</h3>
+        <p>MongoDBは新規顧客の伸び鈍化で-19.4%。引け後はSalesforceが第4四半期ガイダンス未達で約-9%、Snowflakeは売上高ガイダンス引き上げで約+8%と対照的な反応。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px;">
+  <div class="container">
+    <div class="sec-label">Lead Story</div>
+    <h2 class="sec-title">AI・半導体株から資金流出、ディフェンシブへのローテーション鮮明</h2>
+    <div class="lead-wrap">
+      <div class="lead-body">
+        <h2>「金利5%」と「利上げ」の組み合わせが、高バリュエーション株の重しに</h2>
+        <p>12月2日の米国株式市場は、指数間で明暗が分かれた。ダウ工業株30種平均は前日比321.99ドル高の51,257.32ドルと反発した一方、ナスダック総合指数は111.04ポイント安の24,689.01で引けた。S&amp;P500は7,401.26（-0.04%）とほぼ横ばいで、小型株のラッセル2000は+0.6%と堅調だった。</p>
+        <p>主役はセクター間のローテーションだ。ヘルスケアが最も強く、アムジェン（+3〜4%）、サーモフィッシャー（+4.3%）、イーライリリー（通期見通し引き上げで上昇）が買われた。argenxは第3相試験の主要評価項目達成を受けて約16%急騰した。対照的に、エヌビディア（-3.2%）、アステラ・ラボ（-8.3%）、アナログ・デバイセズなど半導体株が売られ、AI関連のバリュエーション懸念と中国向け輸出を巡る規制の不透明感が意識された。</p>
+        <p>背景には金利環境がある。米10年債利回りは5.08%と5%台を維持し、2年債も4.87%に上昇。11月のADP民間雇用者数は7.6万人増（10月は6.7万人に下方修正）と市場予想並みで、FRBが12月8〜9日のFOMCで0.25%の利上げに踏み切るとの見方は揺らいでいない。一部では0.5%の大幅利上げを予想する声も残る。</p>
+        <p>個別では、MongoDBが決算で新規顧客獲得の鈍化を示し19.4%急落、メイシーズも弱い見通しで約15%下落した。フォードは約7%安と自動車株も軟調。引け後にはSalesforceが第3四半期は予想を上回ったものの、第4四半期のガイダンスが市場予想に届かず時間外で約9%下落。一方Snowflakeは売上高が前年比約44%増、通期の製品売上見通しを引き上げ、時間外で約8%上昇した。</p>
+        <p>原油は中東情勢を背景にリスクプレミアムが再び意識され、WTIは87ドル台と堅調。VIXは18.36へ低下しており、市場全体のパニックではなく「物色の入れ替え」の色彩が強い一日だった。</p>
+      </div>
+      <aside class="watch">
+        <h4>TODAY'S WATCH</h4>
+        <ul>
+          <li><b>Salesforce / Snowflake</b><span>時間外の反応（CRM約-9%、SNOW約+8%）が本日のソフトウェア株全体に波及するか</span></li>
+          <li><b>新規失業保険申請件数</b><span>金曜の11月雇用統計を前に労働市場の温度感を確認</span></li>
+          <li><b>FOMC（12月8〜9日）</b><span>0.25%利上げがほぼ織り込み済み。0.5%観測の強弱に注目</span></li>
+          <li><b>日銀12月会合</b><span>利上げ観測が高まる中、JGB10年は2.7%前後で推移</span></li>
+          <li><b>原油・中東情勢</b><span>ホルムズ海峡周辺のリスクでWTIの上振れ余地</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px;">
+  <div class="container">
+    <div class="sec-label">Assets</div>
+    <h2 class="sec-title">主要アセット</h2>
+    <div class="grid4">
+      <div class="card asset">
+        <div class="name">S&amp;P 500</div>
+        <div class="val">7,401.26</div>
+        <div class="chg down">-2.94 (-0.04%)</div>
+        <div class="note">ディフェンシブ高とテック安が相殺し横ばい</div>
+      </div>
+      <div class="card asset">
+        <div class="name">NASDAQ</div>
+        <div class="val">24,689.01</div>
+        <div class="chg down">-111.04 (-0.45%)</div>
+        <div class="note">半導体・AI株が重荷。SMH -2.5%</div>
+      </div>
+      <div class="card asset">
+        <div class="name">WTI 原油</div>
+        <div class="val">$87.42</div>
+        <div class="chg up">+1.01 (+1.17%)</div>
+        <div class="note">中東リスクプレミアムが再燃（引け後スナップショット）</div>
+      </div>
+      <div class="card asset">
+        <div class="name">米10年債利回り</div>
+        <div class="val">5.08%</div>
+        <div class="chg up">+約0.01pt</div>
+        <div class="note">2Y 4.87% / 30Y 5.43% / JGB10Y 2.72%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<canvas id="wave2" class="wave"></canvas>
+
+<section class="dark" style="background:var(--primary);">
+  <div class="container">
+    <div class="sec-label" style="color:#d9a17a;">Finance Focus</div>
+    <h2 class="sec-title" style="color:#fff; border-color:rgba(255,255,255,0.4);">注目株 3銘柄</h2>
+    <div class="grid3">
+      <div class="card focus">
+        <div class="ticker-sym">MDB · MongoDB</div>
+        <div class="move down">-19.4%</div>
+        <h3>決算は予想超えも、新規顧客の鈍化を嫌気</h3>
+        <p>ガイダンス引き上げにもかかわらず、第3四半期の新規顧客獲得ペースの急減速が成長持続性への疑問を呼び、S&amp;P500採用外も含めた当日最大級の下落に。</p>
+        <span class="tag">ソフトウェア / データベース</span>
+      </div>
+      <div class="card focus">
+        <div class="ticker-sym">CRM · Salesforce</div>
+        <div class="move down">約-9%（時間外）</div>
+        <h3>Q3は上振れ、Q4ガイダンスが市場予想に届かず</h3>
+        <p>売上高116.3億ドル（+13%）、調整後EPS 4.14ドルと予想を上回ったが、第4四半期見通しが失望を誘った。Agentforceによる成長加速の証明が問われる。</p>
+        <span class="tag">ソフトウェア / CRM</span>
+      </div>
+      <div class="card focus">
+        <div class="ticker-sym">SNOW · Snowflake</div>
+        <div class="move up">約+8%（時間外）</div>
+        <h3>売上高+44%、通期製品売上見通しを引き上げ</h3>
+        <p>売上高17.4億ドルと予想を約9千万ドル上回り、通期製品売上見通しを62.3億ドルへ上方修正。EPSは小幅未達も、企業のAI活用拡大を評価。</p>
+        <span class="tag">データクラウド / AI</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<canvas id="wave3" class="wave"></canvas>
+
+<section class="short dark" style="background:var(--primary);">
+  <div class="container">
+    <div class="sec-label">Short Version</div>
+    <h2 class="sec-title">30秒でわかる今朝のマーケット</h2>
+    <ol>
+      <li>ダウ+0.63%（51,257）、S&amp;P500 -0.04%（7,401）、ナスダック -0.45%（24,689）とまちまち。</li>
+      <li>ヘルスケア・公益・生活必需品が上昇、半導体・AI株は売られエヌビディアは-3.2%。</li>
+      <li>米国債利回りは2年4.87%・10年5.08%・30年5.43%。12月FOMCでの0.25%利上げ観測が約9割。</li>
+      <li>MongoDB -19.4%、メイシーズ約-15%。引け後はSalesforce約-9%、Snowflake約+8%。</li>
+      <li>WTIは87ドル台へ上昇、VIXは18.36に低下。日本10年債利回りは2.72%前後。</li>
+    </ol>
+  </div>
+</section>
+
+<canvas id="wave4" class="wave"></canvas>
+
+<section class="refs">
+  <div class="container">
+    <div class="sec-label">References</div>
+    <h2 class="sec-title">参照ソース</h2>
+    <ul>
+      <li><a href="https://journalarta.com/en/2026/12/03/stock-market-today-dow-rises-as-nasdaq-falls-at-the-close/" target="_blank" rel="noopener">JournalArta – Stock Market Today: Dow Gains, Nasdaq Falls at Close</a></li>
+      <li><a href="https://unusualwhales.com/news/stock-market-close-mongodb-slides-defensives-lead-2026-12-02" target="_blank" rel="noopener">Unusual Whales – Defensive stocks lift the Dow as MongoDB sinks 19.4%</a></li>
+      <li><a href="https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026" target="_blank" rel="noopener">StockTitan – Stock Market Today Live, December 2, 2026</a></li>
+      <li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/" target="_blank" rel="noopener">Motley Fool – Dow Surges While Nasdaq Slides</a></li>
+      <li><a href="https://247wallst.com/cards/money-rotated-inside-the-market-the-dow-added-364-points-wh-gspc-market-bell-01m8w95bej9pdr49dcrybjgv7q" target="_blank" rel="noopener">24/7 Wall St. – S&amp;P 500 Closes Nearly Flat</a></li>
+      <li><a href="https://tradingeconomics.com/united-states/2-year-note-yield" target="_blank" rel="noopener">Trading Economics – US 2Y / 10Y / 30Y Yields</a></li>
+      <li><a href="https://jp.tradingeconomics.com/japan/government-bond-yield" target="_blank" rel="noopener">Trading Economics – 日本10年国債利回り</a></li>
+      <li><a href="https://www.nikkei.com/article/DGXZQOFL023L60S6A201C2000000/" target="_blank" rel="noopener">日本経済新聞 – 長期金利2.720%に上昇</a></li>
+      <li><a href="https://www.ibtimes.com/us-private-payrolls-rise-76000-november-adp-3810399" target="_blank" rel="noopener">IBTimes – ADP November private payrolls +76,000</a></li>
+      <li><a href="https://www.tipranks.com/news/why-salesforce-stock-tumbles-after-hours-as-snowflake-jumps-and-what-wall-street-sees-next" target="_blank" rel="noopener">TipRanks – Salesforce Tumbles After Hours as Snowflake Jumps</a></li>
+      <li><a href="https://commodity-board.com/oil-futures-snap-higher-as-middle-east-risk-premium-rebuilds" target="_blank" rel="noopener">CMB News – Crude Oil: Risk Premium Rebuilds</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-brand">米国市場 モーニングレポート</div>
+    <p>本レポートは公開情報をもとにしたAI生成レポートであり、投資助言ではありません。</p>
+    <p style="margin-top:6px;">Powered by Cowork &middot; <a href="https://nakaz0415.github.io/nakaz0417/archive.html">Past Reports</a></p>
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=nakaz0415.nakaz0417&left_color=%2321344f&right_color=%23b5472a&left_text=Total%20Visitors" alt="visitor count" style="height:22px; vertical-align:middle; margin-top:8px;">
+  </div>
+</footer>
+
+<script>
+(function() {
+  const configs = [
+    { id: 'wave1', color1: '#21344f', color2: '#f7f3ea', freq: 0.018, amp: 28, speed: 0.012, phase: 0 },
+    { id: 'wave2', color1: '#f7f3ea', color2: '#21344f', freq: 0.022, amp: 24, speed: 0.009, phase: 1.5 },
+    { id: 'wave3', color1: '#21344f', color2: '#f7f3ea', freq: 0.016, amp: 30, speed: 0.014, phase: 3.0 },
+    { id: 'wave4', color1: '#f7f3ea', color2: '#21344f', freq: 0.020, amp: 26, speed: 0.011, phase: 4.5 },
+  ];
+  configs.forEach(cfg => {
+    const canvas = document.getElementById(cfg.id);
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    let t = 0, rafId = null, active = false;
+    function resize() { canvas.width = canvas.offsetWidth || window.innerWidth; canvas.height = canvas.offsetHeight || 80; }
+    function draw() {
+      if (!active) return;
+      resize();
+      const w = canvas.width, h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = cfg.color1; ctx.fillRect(0, 0, w, h / 2);
+      ctx.beginPath(); ctx.moveTo(0, h / 2);
+      for (let x = 0; x <= w; x++) {
+        const y = h / 2 + Math.sin(x * cfg.freq + t + cfg.phase) * cfg.amp + Math.sin(x * cfg.freq * 1.7 + t * 0.8 + cfg.phase) * (cfg.amp * 0.4);
+        ctx.lineTo(x, y);
+      }
+      ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath();
+      ctx.fillStyle = cfg.color2; ctx.fill();
+      t += cfg.speed; rafId = requestAnimationFrame(draw);
+    }
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting && !active) { active = true; draw(); }
+        else if (!e.isIntersecting) { active = false; if (rafId) cancelAnimationFrame(rafId); }
+      });
+    }, { threshold: 0.01 });
+    obs.observe(canvas);
+    window.addEventListener('resize', resize);
+    resize();
+  });
+})();
+</script>
+</body>
+</html>
