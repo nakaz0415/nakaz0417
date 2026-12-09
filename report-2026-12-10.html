@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>米国市場 モーニングレポート | 2026.12.10</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f3ea;--fg:#1a2230;--primary:#21344f;--accent:#b5472a;--border:#d6cfc4;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--fg);font-family:'Noto Sans JP',sans-serif;line-height:1.8;}
+a{color:var(--accent);}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px;}
+header{background:var(--primary);color:#fff;}
+.head-top{display:flex;justify-content:space-between;align-items:flex-end;padding:30px 0 22px;gap:20px;flex-wrap:wrap;}
+.brand{font-family:'Noto Sans JP',sans-serif;font-weight:900;font-size:34px;letter-spacing:0.04em;line-height:1.1;}
+.brand .accent{color:#d9a17a;font-weight:700;}
+.brand-sub{font-size:11px;letter-spacing:0.35em;margin-top:8px;color:rgba(255,255,255,0.65);text-transform:uppercase;}
+.dateline{text-align:right;font-size:12px;letter-spacing:0.18em;color:rgba(255,255,255,0.85);}
+.dateline .big{font-family:'Noto Sans JP',sans-serif;font-size:24px;font-weight:700;display:block;letter-spacing:0.04em;margin-bottom:4px;}
+.ticker-bar{overflow:hidden;white-space:nowrap;background:rgba(0,0,0,0.25);padding:9px 0;}
+.ticker-inner{display:inline-block;animation:ticker 32s linear infinite;}
+.ticker-inner span{display:inline-block;margin:0 38px;font-size:12px;letter-spacing:0.07em;color:rgba(255,255,255,0.88);}
+.ticker-inner span .tick-label{color:rgba(255,255,255,0.5);margin-right:6px;}
+.tick-up{color:#5cd47b;font-weight:700;}
+.tick-down{color:#f27a6c;font-weight:700;}
+@keyframes ticker{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+.hero{height:340px;background:linear-gradient(135deg,#21344f 0%,#2f4a6e 55%,#b5472a 130%);color:#fff;display:flex;align-items:center;}
+.hero .kicker{font-size:12px;letter-spacing:0.3em;color:#d9a17a;font-weight:700;margin-bottom:14px;}
+.hero h1{font-size:36px;font-weight:900;line-height:1.4;max-width:860px;}
+.hero p{margin-top:16px;font-size:15px;color:rgba(255,255,255,0.85);max-width:800px;}
+canvas.wave{display:block;width:100%;height:80px;}
+section{padding:56px 0;}
+.sec-label{font-size:12px;letter-spacing:0.3em;color:var(--accent);font-weight:700;margin-bottom:6px;text-transform:uppercase;}
+.sec-title{font-size:26px;font-weight:900;color:var(--primary);margin-bottom:26px;border-bottom:2px solid var(--primary);padding-bottom:10px;}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;}
+.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px;}
+.card{background:#fff;border:1px solid var(--border);border-radius:6px;padding:24px;}
+.card h3{font-size:17px;color:var(--primary);margin-bottom:10px;line-height:1.5;}
+.card .num{font-size:12px;color:var(--accent);font-weight:700;letter-spacing:0.2em;}
+.card p{font-size:14px;}
+.lead{display:grid;grid-template-columns:2fr 1fr;gap:32px;}
+.lead-body h2{font-size:24px;color:var(--primary);line-height:1.5;margin-bottom:16px;}
+.lead-body p{margin-bottom:14px;font-size:15px;}
+.watch{background:var(--primary);color:#fff;border-radius:6px;padding:26px;}
+.watch h4{font-size:14px;letter-spacing:0.25em;color:#d9a17a;margin-bottom:14px;}
+.watch li{list-style:none;padding:9px 0;border-bottom:1px solid rgba(255,255,255,0.15);font-size:14px;}
+.asset{background:#fff;border:1px solid var(--border);border-top:4px solid var(--primary);border-radius:6px;padding:20px;}
+.asset .name{font-size:12px;letter-spacing:0.15em;color:#5b6472;}
+.asset .val{font-size:26px;font-weight:900;color:var(--primary);margin:6px 0;}
+.asset .chg{font-size:14px;font-weight:700;}
+.up{color:#1f8a4c;}.down{color:#c0392b;}
+.asset .note{font-size:12px;color:#5b6472;margin-top:6px;}
+.stock .tkr{display:inline-block;background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:2px 10px;border-radius:3px;letter-spacing:0.1em;}
+.stock .price{font-size:22px;font-weight:900;color:var(--primary);margin:10px 0 4px;}
+.short{background:var(--primary);color:#fff;}
+.short .sec-title{color:#fff;border-color:rgba(255,255,255,0.4);}
+.short ol{padding-left:22px;}
+.short li{margin-bottom:12px;font-size:15px;}
+.refs li{font-size:13px;margin-bottom:6px;list-style:none;}
+footer{background:var(--primary);color:rgba(255,255,255,0.8);padding:40px 0;text-align:center;font-size:13px;}
+.foot-brand{font-size:20px;font-weight:900;color:#fff;margin-bottom:10px;letter-spacing:0.04em;}
+footer a{color:#d9a17a;}
+footer img{margin-top:16px;}
+@media(max-width:860px){.grid3,.grid4,.lead{grid-template-columns:1fr;}.hero h1{font-size:26px;}.hero{height:auto;padding:50px 0;}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap head-top">
+    <div>
+      <div class="brand">米国市場 <span class="accent">モーニングレポート</span></div>
+      <div class="brand-sub">U.S. Markets Morning Edition · Curated by AI Research</div>
+    </div>
+    <div class="dateline"><span class="big">2026年12月10日(木)</span>前営業日：2026年12月9日(水) 終値ベース</div>
+  </div>
+  <div class="ticker-bar"><div class="ticker-inner">
+    <span><span class="tick-label">US 2Y</span>4.79% <span class="tick-down">▼3bp</span></span>
+    <span><span class="tick-label">US 10Y</span>4.94% <span class="tick-down">▼6bp</span></span>
+    <span><span class="tick-label">US 30Y</span>5.33% <span class="tick-down">▼</span></span>
+    <span><span class="tick-label">JGB 10Y</span>2.78% <span class="tick-down">—</span></span>
+    <span><span class="tick-label">S&amp;P500</span>7,258.07 <span class="tick-up">+0.01%</span></span>
+    <span><span class="tick-label">NASDAQ</span>24,063.38 <span class="tick-up">+0.16%</span></span>
+    <span><span class="tick-label">MU</span>$739.08 <span class="tick-up">+11.13%</span></span>
+    <span><span class="tick-label">MSFT</span>$457.89 <span class="tick-down">-3.98%</span></span>
+    <span><span class="tick-label">VIX</span>20.57 <span class="tick-down">-5.78%</span></span>
+    <span><span class="tick-label">US 2Y</span>4.79% <span class="tick-down">▼3bp</span></span>
+    <span><span class="tick-label">US 10Y</span>4.94% <span class="tick-down">▼6bp</span></span>
+    <span><span class="tick-label">US 30Y</span>5.33% <span class="tick-down">▼</span></span>
+    <span><span class="tick-label">JGB 10Y</span>2.78% <span class="tick-down">—</span></span>
+    <span><span class="tick-label">S&amp;P500</span>7,258.07 <span class="tick-up">+0.01%</span></span>
+    <span><span class="tick-label">NASDAQ</span>24,063.38 <span class="tick-up">+0.16%</span></span>
+    <span><span class="tick-label">MU</span>$739.08 <span class="tick-up">+11.13%</span></span>
+    <span><span class="tick-label">MSFT</span>$457.89 <span class="tick-down">-3.98%</span></span>
+    <span><span class="tick-label">VIX</span>20.57 <span class="tick-down">-5.78%</span></span>
+  </div></div>
+</header>
+
+<div class="hero"><div class="wrap">
+  <div class="kicker">TODAY'S HEADLINE</div>
+  <h1>FRB、全会一致で0.25%利上げ（4.00〜4.25%）。2027年も追加2回を示唆も、株式はほぼ横ばいで消化</h1>
+  <p>ウォーシュ議長は「物価安定を実現する」と強調。長期金利は低下しイールドカーブは2年ぶりの平坦化。マイクロンが11%急伸する一方、ソフトウェア株は売られた。</p>
+</div></div>
+
+<canvas id="wave1" class="wave"></canvas>
+
+<section><div class="wrap">
+  <div class="sec-label">Quick Reading</div>
+  <div class="sec-title">3分で読む今朝のポイント</div>
+  <div class="grid3">
+    <div class="card"><div class="num">01 · FED</div><h3>今サイクル2回目の利上げ</h3><p>政策金利は4.00〜4.25%へ。ドットプロットの中央値は2027年に追加2回の利上げを示し、9月時点の「据え置き」から大きくタカ派化。1月会合での追加利上げ確率は約3分の2と織り込まれた。</p></div>
+    <div class="card"><div class="num">02 · RATES</div><h3>長期金利低下、カーブ平坦化</h3><p>10年債利回りは約6bp低下の4.94%、2年債は4.79%。利上げは織り込み済みで、インフレ抑制への本気度が長期金利の低下につながった。ドル指数は105台へ上昇。</p></div>
+    <div class="card"><div class="num">03 · STOCKS</div><h3>半導体高・ソフトウェア安</h3><p>S&amp;P500は+0.01%と横ばい。マイクロン+11%、AMD・シノプシス高。一方マイクロソフト-4%、アドビ・セールスフォースも下落。ラッセル2000は+0.68%と堅調。</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sec-label">Lead Story</div>
+  <div class="sec-title">タカ派利上げを市場は冷静に消化、焦点は今夜のCPIへ</div>
+  <div class="lead">
+    <div class="lead-body">
+      <h2>「物価安定を実現する」――ウォーシュFRBの決意表明</h2>
+      <p>FRBは12月9日のFOMCで政策金利を0.25%引き上げ、4.00〜4.25%とした。9月の利上げ、10月の据え置きに続く今サイクル2回目の利上げで、投票メンバー12人全員が賛成した。声明は地政学リスクによる不確実性の高さに触れつつも、国内支出は「底堅さを示している」と評価した。</p>
+      <p>注目はドットプロットで、中央値は2027年にさらに2回の利上げを示し、8人は3回を予想した。10月のPCEインフレ率は前年比3.8%と高止まりしており、インフレ抑制を最優先する姿勢が鮮明になった。一方、11月の非農業部門雇用者数は6,000人減と予想（8.6万人増）を下回っており、景気減速下での利上げという難しい局面にある。</p>
+      <p>株式市場は発表後、議長会見中に一時0.5%程度下落したが、引けにかけて持ち直しS&amp;P500は7,258.07（+0.01%）、ナスダックは24,063.38（+0.16%）で取引を終えた。債券市場では長期ゾーン中心に利回りが低下し、2年-10年のカーブは約2年ぶりの平坦さとなった。今夜発表の11月CPI（予想：前年比3.7%）が上振れすれば、1月利上げ観測がさらに強まる可能性がある。</p>
+    </div>
+    <div class="watch">
+      <h4>TODAY'S WATCH</h4>
+      <ul>
+        <li>🇺🇸 11月CPI（予想 前年比+3.7%）</li>
+        <li>📈 ブロードコム決算後の半導体株の反応</li>
+        <li>💻 アドビ決算とソフトウェア株の動向</li>
+        <li>🛢 ホルムズ海峡リスクと原油・ブレント90ドル台</li>
+        <li>🏦 FRB高官発言・1月利上げ確率の変化</li>
+        <li>🟢 エヌビディアの遅延している10-Q提出</li>
+      </ul>
+    </div>
+  </div>
+  <div class="grid4">
+    <div class="asset"><div class="name">S&amp;P 500</div><div class="val">7,258.07</div><div class="chg up">+0.01%</div><div class="note">利上げ後は横ばいで引け</div></div>
+    <div class="asset"><div class="name">NASDAQ</div><div class="val">24,063.38</div><div class="chg up">+0.16%</div><div class="note">半導体高がソフト安を相殺</div></div>
+    <div class="asset"><div class="name">WTI原油</div><div class="val">$82.18</div><div class="chg down">-0.13%</div><div class="note">在庫増とホルムズ海峡リスクが綱引き</div></div>
+    <div class="asset"><div class="name">米10年債利回り</div><div class="val">4.94%</div><div class="chg down">約-6bp</div><div class="note">VIX 20.57（-5.78%）／ダウ 50,735.17（-0.01%）</div></div>
+  </div>
+</div></section>
+
+<canvas id="wave2" class="wave"></canvas>
+
+<section style="background:var(--primary);padding-top:20px;"><div class="wrap">
+  <div class="sec-label" style="color:#d9a17a">Finance Focus</div>
+  <div class="sec-title" style="color:#fff;border-color:rgba(255,255,255,0.4)">注目株 3銘柄</div>
+  <div class="grid3">
+    <div class="card stock"><span class="tkr">MU</span><h3 style="margin-top:10px">マイクロン・テクノロジー</h3><div class="price">$739.08 <span class="up" style="font-size:15px">+11.13%</span></div><p>自社株買いの制限期間終了を受けて急伸し、メモリー関連の買いが広がった。12月17日に決算発表を控え、AI向けメモリー需要の持続性が次の焦点。</p></div>
+    <div class="card stock"><span class="tkr">AVGO</span><h3 style="margin-top:10px">ブロードコム</h3><div class="price">決算好調 <span class="up" style="font-size:15px">時間外 +0.4%</span></div><p>第4四半期売上高は354.4億ドル（前年比+97%）、AI半導体売上は223億ドル（+245%）で予想超え。次四半期売上ガイダンスは約387億ドルと市場予想を上回り、配当も11%増額。</p></div>
+    <div class="card stock"><span class="tkr">MSFT</span><h3 style="margin-top:10px">マイクロソフト</h3><div class="price">$457.89 <span class="down" style="font-size:15px">-3.98%</span></div><p>ソフトウェア株全般への売りに押され約4%下落。アドビ（-4.6%前後）、セールスフォース（-3.4%前後）も軟調で、AI投資の回収懸念がソフト株の重しに。</p></div>
+  </div>
+</div></section>
+
+<canvas id="wave3" class="wave"></canvas>
+
+<section class="short"><div class="wrap">
+  <div class="sec-label" style="color:#d9a17a">Short Version</div>
+  <div class="sec-title">忙しい人のための5行まとめ</div>
+  <ol>
+    <li>FRBは全会一致で0.25%利上げ（4.00〜4.25%）、2027年も追加2回の利上げを示唆。</li>
+    <li>主要3指数はほぼ横ばい。S&amp;P500 7,258（+0.01%）、ナスダック 24,063（+0.16%）、ダウ 50,735（-0.01%）。</li>
+    <li>米10年債は4.94%へ低下、2年債4.79%。イールドカーブは約2年ぶりの平坦化。</li>
+    <li>マイクロン+11%、ブロードコムは好決算。一方マイクロソフト-4%などソフト株が下落。</li>
+    <li>今夜の11月CPI（予想+3.7%）が1月追加利上げを占う最大の材料。</li>
+  </ol>
+</div></section>
+
+<canvas id="wave4" class="wave"></canvas>
+
+<section><div class="wrap">
+  <div class="sec-label">References</div>
+  <div class="sec-title">参考情報</div>
+  <ul class="refs">
+    <li>・<a href="https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/">VistaP Global – S&amp;P 500, Dow and Nasdaq Close Little Changed (Dec 9, 2026)</a></li>
+    <li>・<a href="https://www.kitco.com/news/off-the-wire/2026-12-09/fed-unanimously-raises-rates-treasury-yields-pull-back">Kitco / Reuters – Fed unanimously raises rates; Treasury yields pull back</a></li>
+    <li>・<a href="https://eurasiabusinessnews.com/2026/12/09/stock-market-today-december-9-2026-fed-raises-rates-to-4-00-4-25-and-stocks-slip-as-warsh-speaks/">Eurasia Business News – Fed Raises Rates to 4.00%–4.25%</a></li>
+    <li>・<a href="https://journalarta.com/en/2026/12/10/stock-market-today-sp-500-slips-0-19-at-midday-as-micron-jumps-and-software-stocks-sag-before-the-fed">JournalArta – Midday market snapshot (Dec 9, 2026)</a></li>
+    <li>・<a href="https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat">StockAnalysis – Broadcom Q4 FY2026 results</a></li>
+    <li>・<a href="https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261203.htm">財務省 – 10年利付国債入札結果（2026年12月3日）</a></li>
+    <li style="margin-top:10px;color:#5b6472">※US 30Yは12月9日日中値、JGB 10Yは直近（12月上旬）の水準を参考値として掲載。</li>
+  </ul>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="foot-brand">米国市場 モーニングレポート</div>
+  <p>本レポートは公開情報をもとにしたAI生成レポートであり、投資助言ではありません。</p>
+  <p>Powered by Cowork · <a href="https://nakaz0415.github.io/nakaz0417/archive.html">Past Reports</a></p>
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=nakaz0415.nakaz0417&left_color=%2321344f&right_color=%23b5472a&left_text=Total%20Visitors" alt="visitor badge">
+</div></footer>
+
+<script>
+(function() {
+  const configs = [
+    { id: 'wave1', color1: '#21344f', color2: '#f7f3ea', freq: 0.018, amp: 28, speed: 0.012, phase: 0 },
+    { id: 'wave2', color1: '#f7f3ea', color2: '#21344f', freq: 0.022, amp: 24, speed: 0.009, phase: 1.5 },
+    { id: 'wave3', color1: '#21344f', color2: '#f7f3ea', freq: 0.016, amp: 30, speed: 0.014, phase: 3.0 },
+    { id: 'wave4', color1: '#f7f3ea', color2: '#21344f', freq: 0.020, amp: 26, speed: 0.011, phase: 4.5 },
+  ];
+  configs.forEach(cfg => {
+    const canvas = document.getElementById(cfg.id);
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    let t = 0, rafId = null, active = false;
+    function resize() { canvas.width = canvas.offsetWidth || window.innerWidth; canvas.height = canvas.offsetHeight || 80; }
+    function draw() {
+      if (!active) return;
+      resize();
+      const w = canvas.width, h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = cfg.color1; ctx.fillRect(0, 0, w, h / 2);
+      ctx.beginPath(); ctx.moveTo(0, h / 2);
+      for (let x = 0; x <= w; x++) {
+        const y = h / 2 + Math.sin(x * cfg.freq + t + cfg.phase) * cfg.amp + Math.sin(x * cfg.freq * 1.7 + t * 0.8 + cfg.phase) * (cfg.amp * 0.4);
+        ctx.lineTo(x, y);
+      }
+      ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath();
+      ctx.fillStyle = cfg.color2; ctx.fill();
+      t += cfg.speed; rafId = requestAnimationFrame(draw);
+    }
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting && !active) { active = true; draw(); }
+        else if (!e.isIntersecting) { active = false; if (rafId) cancelAnimationFrame(rafId); }
+      });
+    }, { threshold: 0.01 });
+    obs.observe(canvas);
+    window.addEventListener('resize', resize);
+    resize();
+  });
+})();
+</script>
+</body>
+</html>
