@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>米国市場 モーニングレポート | 2026.12.11</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#f7f3ea; --fg:#1a2230; --primary:#21344f; --accent:#b5472a; --border:#d6cfc4; --muted:#5d6675; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--fg); font-family: 'Noto Sans JP', sans-serif; line-height: 1.8; }
+a { color: var(--accent); }
+.container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.site-header { background: var(--primary); color: #fff; }
+.header-top { padding: 28px 0 22px; }
+.header-flex { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; }
+.brand { font-family: 'Noto Sans JP', sans-serif; font-weight: 900; font-size: 34px; letter-spacing: 0.04em; line-height: 1.1; }
+.brand .accent { color: #d9a17a; font-weight: 700; }
+.brand-sub { font-size: 11px; letter-spacing: 0.35em; margin-top: 8px; color: rgba(255,255,255,0.65); text-transform: uppercase; }
+.dateline { text-align: right; font-size: 12px; letter-spacing: 0.18em; color: rgba(255,255,255,0.85); }
+.dateline .big { font-family: 'Noto Sans JP', sans-serif; font-size: 24px; font-weight: 700; display: block; letter-spacing: 0.04em; margin-bottom: 4px; }
+.ticker-bar { overflow: hidden; white-space: nowrap; background: rgba(0,0,0,0.25); padding: 9px 0; }
+.ticker-inner { display: inline-block; animation: ticker 32s linear infinite; }
+.ticker-inner span { display: inline-block; margin: 0 38px; font-size: 12px; letter-spacing: 0.07em; color: rgba(255,255,255,0.88); }
+.ticker-inner span .tick-label { color: rgba(255,255,255,0.5); margin-right: 6px; }
+.tick-up { color: #5cd47b; font-weight: 700; }
+.tick-down { color: #f27a6c; font-weight: 700; }
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.hero { height: 340px; background: linear-gradient(135deg, rgba(33,52,79,0.96), rgba(90,30,20,0.88)), repeating-linear-gradient(90deg, rgba(255,255,255,0.05) 0 1px, transparent 1px 60px); color: #fff; display: flex; align-items: center; position: relative; overflow: hidden; }
+.hero::after { content: ""; position: absolute; right: -40px; bottom: -30px; width: 520px; height: 260px; background: linear-gradient(170deg, transparent 0 30%, rgba(242,122,108,0.28) 30% 32%, transparent 32%), linear-gradient(160deg, transparent 0 55%, rgba(242,122,108,0.4) 55% 57%, transparent 57%); }
+.hero-kicker { font-size: 12px; letter-spacing: 0.3em; color: #d9a17a; font-weight: 700; margin-bottom: 12px; }
+.hero h1 { font-size: 36px; font-weight: 900; line-height: 1.35; max-width: 800px; }
+.hero p { margin-top: 14px; max-width: 720px; color: rgba(255,255,255,0.82); font-size: 15px; }
+canvas.wave { display: block; width: 100%; height: 80px; }
+section { padding: 48px 0; }
+.sec-title { font-size: 13px; letter-spacing: 0.3em; color: var(--accent); font-weight: 700; margin-bottom: 6px; text-transform: uppercase; }
+.sec-head { font-size: 26px; font-weight: 900; margin-bottom: 24px; color: var(--primary); }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.card { background: #fff; border: 1px solid var(--border); border-radius: 6px; padding: 22px; }
+.card .num { font-size: 32px; font-weight: 900; color: var(--accent); line-height: 1; }
+.card h3 { font-size: 17px; margin: 10px 0 8px; color: var(--primary); }
+.card p { font-size: 14px; color: var(--muted); }
+.lead { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; }
+.lead-body p { margin-bottom: 16px; font-size: 15.5px; }
+.watch { background: #fff; border-left: 4px solid var(--accent); padding: 22px; border-radius: 4px; }
+.watch h4 { color: var(--primary); margin-bottom: 10px; font-size: 16px; }
+.watch li { margin: 0 0 10px 18px; font-size: 14px; }
+.asset { text-align: center; }
+.asset .label { font-size: 12px; letter-spacing: 0.2em; color: var(--muted); }
+.asset .val { font-size: 26px; font-weight: 900; color: var(--primary); margin: 6px 0; }
+.down { color: #c0392b; font-weight: 700; }
+.up { color: #1e8a4c; font-weight: 700; }
+.focus .ticker-sym { font-size: 13px; letter-spacing: 0.2em; color: var(--accent); font-weight: 700; }
+.short-box { background: var(--primary); color: #fff; border-radius: 8px; padding: 36px 40px; }
+.refs-sec { background: var(--primary); color: #fff; padding-top: 20px; }
+.refs-sec a { color: #f0c9a8; }
+.refs-sec .note { color: rgba(255,255,255,0.6); }
+.short-box .sec-head { color: #fff; }
+.short-box ol { margin-left: 22px; }
+.short-box li { margin-bottom: 12px; font-size: 15.5px; }
+.refs li { margin: 0 0 8px 20px; font-size: 14px; }
+.site-footer { background: var(--primary); color: rgba(255,255,255,0.8); text-align: center; padding: 34px 0 40px; font-size: 13px; }
+.site-footer a { color: #d9a17a; }
+.foot-brand { font-weight: 900; font-size: 20px; color: #fff; margin-bottom: 8px; letter-spacing: 0.04em; }
+.note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+@media (max-width: 860px) { .grid3, .grid4, .lead { grid-template-columns: 1fr; } .hero h1 { font-size: 26px; } .dateline { text-align: left; } }
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-top">
+    <div class="container header-flex">
+      <div>
+        <div class="brand">米国市場 <span class="accent">モーニングレポート</span></div>
+        <div class="brand-sub">U.S. Markets Morning Edition &middot; Curated by AI Research</div>
+      </div>
+      <div class="dateline">
+        <span class="big">2026年12月11日(金)</span>
+        前営業日 12月10日(木) 終値ベース
+      </div>
+    </div>
+  </div>
+  <div class="ticker-bar">
+    <div class="ticker-inner">
+      <span><span class="tick-label">S&amp;P 500</span><span class="tick-down">7,046.57 −2.91%</span></span>
+      <span><span class="tick-label">NASDAQ</span><span class="tick-down">23,334.34 −3.03%</span></span>
+      <span><span class="tick-label">DOW</span><span class="tick-down">49,148.59 −3.13%</span></span>
+      <span><span class="tick-label">US 2Y</span>4.77%</span>
+      <span><span class="tick-label">US 10Y</span>4.93%</span>
+      <span><span class="tick-label">US 30Y</span>5.32%</span>
+      <span><span class="tick-label">JGB 10Y</span>2.64%</span>
+      <span><span class="tick-label">WTI</span><span class="tick-down">$81.40</span></span>
+      <span><span class="tick-label">VIX</span><span class="tick-up">26.23</span></span>
+      <span><span class="tick-label">NVDA</span><span class="tick-down">急落</span></span>
+      <span><span class="tick-label">AVGO</span><span class="tick-up">上昇</span></span>
+      <span><span class="tick-label">CAT</span><span class="tick-down">急落</span></span>
+      <span><span class="tick-label">S&amp;P 500</span><span class="tick-down">7,046.57 −2.91%</span></span>
+      <span><span class="tick-label">NASDAQ</span><span class="tick-down">23,334.34 −3.03%</span></span>
+      <span><span class="tick-label">DOW</span><span class="tick-down">49,148.59 −3.13%</span></span>
+      <span><span class="tick-label">US 2Y</span>4.77%</span>
+      <span><span class="tick-label">US 10Y</span>4.93%</span>
+      <span><span class="tick-label">US 30Y</span>5.32%</span>
+      <span><span class="tick-label">JGB 10Y</span>2.64%</span>
+      <span><span class="tick-label">WTI</span><span class="tick-down">$81.40</span></span>
+      <span><span class="tick-label">VIX</span><span class="tick-up">26.23</span></span>
+      <span><span class="tick-label">NVDA</span><span class="tick-down">急落</span></span>
+      <span><span class="tick-label">AVGO</span><span class="tick-up">上昇</span></span>
+      <span><span class="tick-label">CAT</span><span class="tick-down">急落</span></span>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="container" style="position:relative; z-index:1;">
+    <div class="hero-kicker">TODAY'S HEADLINE</div>
+    <h1>ダウ1,587ドル安、S&amp;P500は−2.9%<br>利上げ翌日に「粘着インフレ」とAI資金懸念が直撃</h1>
+    <p>FRBの0.25%利上げ（4.00〜4.25%）と2027年の追加2回利上げ示唆を受け、11月CPI（前年比3.7%）で高インフレが再確認。S&amp;P500構成銘柄の約94%が下落する全面安となった。</p>
+  </div>
+</div>
+
+<canvas id="wave1" class="wave"></canvas>
+
+<section>
+  <div class="container">
+    <div class="sec-title">Quick Reading</div>
+    <div class="sec-head">今日の3大ポイント</div>
+    <div class="grid3">
+      <div class="card"><div class="num">01</div><h3>3指数そろって3%前後の急落</h3><p>ダウは−1,586.58ドル（−3.13%）、ナスダックは−3.03%。S&amp;P500は7,046.57で史上最高値から約9.9%下の水準に戻り、調整局面入り目前。</p></div>
+      <div class="card"><div class="num">02</div><h3>タカ派FRB＋CPI 3.7%</h3><p>FRBは9日に全会一致で利上げし、2027年にさらに2回の利上げを示唆。11月CPIは前月比−0.1%と予想通りだが、前年比3.7%・コア2.9%と高止まり。</p></div>
+      <div class="card"><div class="num">03</div><h3>VIXは26超え、恐怖指数が急上昇</h3><p>VIXは+26.5%の26.23。一方で債券には買いが入り、米10年債利回りは4.93%とほぼ横ばい。30年債入札（5.300%）も需要は堅調だった。</p></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="container lead">
+    <div class="lead-body">
+      <div class="sec-title">Lead Story</div>
+      <div class="sec-head">利上げ・インフレ・AI資金――三重苦で全面安</div>
+      <p>10日（木）の米国株式市場は全面安となった。前日のFOMCでFRBは政策金利を0.25%引き上げて4.00〜4.25%とし、2027年にさらに2回の利上げを見込む姿勢を示した。先物市場では1月会合での追加利上げ確率が約8割まで織り込まれている。</p>
+      <p>同日朝に発表された11月の消費者物価指数（CPI）は前月比−0.1%、前年比3.7%と市場予想並み。ガソリン価格の低下でヘッドラインは落ち着いたものの、食品（+0.5%）や住居費（+0.4%）は上昇が続き、インフレの粘着性が改めて意識された。10年債利回りは発表後に一時4.99%まで上昇したが、株安に伴う安全資産需要で4.93%まで戻した。</p>
+      <p>売りを加速させたのはAI関連だ。エヌビディアは遅れて提出した四半期報告書（10-Q）でSEC・司法省の調査や経営トップ喪失リスクを開示し急落。英データセンター企業Nscaleの米ウェストバージニア拠点の計画縮小を巡る資金調達懸念も広がり、キャタピラーやGEベルノバ、コアウィーブなどAIインフラ関連に売りが波及した。アップル、アルファベット、エヌビディアはいずれも時価総額を1,000億ドル超失った。一方、好決算のブロードコムは逆行高となった。</p>
+      <p>暗号資産も軟調で、ビットコインは5%超下落し4万7,000ドル台に。金も−2.3%と、リスク資産・インフレヘッジ資産の双方で換金売りが目立った。</p>
+    </div>
+    <aside class="watch">
+      <h4>Today's Watch</h4>
+      <ul>
+        <li>コストコ（COST）決算：10日引け後発表の内容と株価反応</li>
+        <li>1月FOMC利上げ確率（約80%）の変化とFRB高官発言</li>
+        <li>エヌビディアを巡る規制・調査報道の続報</li>
+        <li>VIX 26台からの落ち着きの有無と週末前のポジション調整</li>
+        <li>来週の日銀会合（12/17-18）を控えた円相場・JGB利回り</li>
+        <li>アンソロピック株：15日に浮動株の約21%がロックアップ解除</li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="container">
+    <div class="sec-title">Assets</div>
+    <div class="sec-head">主要アセット</div>
+    <div class="grid4">
+      <div class="card asset"><div class="label">S&amp;P 500</div><div class="val">7,046.57</div><div class="down">−211.50（−2.91%）</div></div>
+      <div class="card asset"><div class="label">NASDAQ</div><div class="val">23,334.34</div><div class="down">−729.04（−3.03%）</div></div>
+      <div class="card asset"><div class="label">WTI原油</div><div class="val">$81.40</div><div class="down">−$0.61（−0.74%）</div><p class="note">ブレント $90.18（+0.5%）</p></div>
+      <div class="card asset"><div class="label">米10年債利回り</div><div class="val">4.93%</div><div class="up">−0.8bp</div><p class="note">2Y 4.77% / 30Y 5.32%</p></div>
+    </div>
+  </div>
+</section>
+
+<canvas id="wave2" class="wave"></canvas>
+
+<section style="background:var(--primary); color:#fff; padding-top:20px;">
+  <div class="container focus">
+    <div class="sec-title" style="color:#d9a17a;">Finance Focus</div>
+    <div class="sec-head" style="color:#fff;">注目の3銘柄</div>
+    <div class="grid3">
+      <div class="card"><div class="ticker-sym">NVDA</div><h3>エヌビディア：急落</h3><p>遅延した10-Qで、SEC・司法省による調査やジェンスン・フアンCEO喪失をリスク要因として開示。中国への先端チップ流出を巡る安全保障上の懸念も重なり、日中は4%超安。2026年安値に接近。</p></div>
+      <div class="card"><div class="ticker-sym">AVGO</div><h3>ブロードコム：逆行高</h3><p>AI半導体売上高が前年比245%増の223億ドルと好決算。今四半期は260億ドルを見込み、全面安の中で日中+3%前後と数少ない上昇銘柄に。AI需要の強さを示した。</p></div>
+      <div class="card"><div class="ticker-sym">CAT</div><h3>キャタピラー：急落</h3><p>Nscaleのウェストバージニア拠点に電源設備を供給する予定だったことから、計画縮小報道で日中7%超安。GEベルノバ（日中−6%台）などAI電力関連も連れ安した。</p></div>
+    </div>
+  </div>
+</section>
+
+<canvas id="wave3" class="wave"></canvas>
+
+<section>
+  <div class="container"><div class="short-box">
+    <div class="sec-title" style="color:#d9a17a;">Short Version</div>
+    <div class="sec-head">3分でわかる今朝のマーケット</div>
+    <ol>
+      <li>ダウ−3.13%、S&amp;P500−2.91%、ナスダック−3.03%と全面安。S&amp;P500構成銘柄の約94%が下落。</li>
+      <li>FRBは政策金利を4.00〜4.25%に引き上げ、2027年に追加2回の利上げを示唆。1月利上げ確率は約80%。</li>
+      <li>11月CPIは前年比3.7%（コア2.9%）と予想通りながら高止まり。インフレの粘着性が嫌気された。</li>
+      <li>エヌビディアの調査開示とNscaleの計画縮小でAIインフラ株に売り。ブロードコムは好決算で逆行高。</li>
+      <li>米10年債4.93%、2年債4.77%、30年債5.32%と債券は底堅い。VIXは26.23へ急上昇、WTIは81ドル台。</li>
+    </ol>
+  </div></div>
+</section>
+
+<canvas id="wave4" class="wave"></canvas>
+
+<section class="refs-sec">
+  <div class="container">
+    <div class="sec-title" style="color:#d9a17a;">References</div>
+    <div class="sec-head" style="color:#fff;">参考ソース</div>
+    <ul class="refs">
+      <li><a href="https://www.bnnbloomberg.ca/markets/2026/12/10/the-sp-500-tumbles-2-and-the-dow-drops-1300-points-in-a-near-wipeout-on-wall-street/" target="_blank" rel="noopener">AP / BNN Bloomberg – The S&amp;P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street</a></li>
+      <li><a href="https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html" target="_blank" rel="noopener">CNBC – Stock market news for Dec. 10, 2026</a></li>
+      <li><a href="https://vistapglobal.com/stock-market-today-december-10-2026-dow-falls-1587-points-as-sticky-cpi-a-hawkish-fed-and-ai-funding-worries-rattle-wall-street-aapl-ant-avgo-bmy-cat-cost-eprx-googl-modd-nvda-psky/" target="_blank" rel="noopener">VistaP Global – Stock Market Today, December 10, 2026</a></li>
+      <li><a href="https://tradingeconomics.com/united-states/2-year-note-yield" target="_blank" rel="noopener">Trading Economics – US 2-Year Note Yield</a></li>
+      <li><a href="https://tradingeconomics.com/united-states/30-year-bond-yield" target="_blank" rel="noopener">Trading Economics – US 30-Year Bond Yield</a></li>
+      <li><a href="https://wisevoter.com/world/us/2026/12/10/treasury-sells-22-billion-30-year-bonds" target="_blank" rel="noopener">US Treasury Sells $22 Billion in 30-Year Bonds at 5.300% High Yield</a></li>
+      <li><a href="https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455" target="_blank" rel="noopener">Investing.com – Global yields cling near multi-month lows as haven flows defy Fed hike</a></li>
+    </ul>
+    <p class="note">※個別株の騰落率は取引時間中の報道値を含みます。JGB 10年利回りは12月10日の市場値（約2.64%）。</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="foot-brand">米国市場 モーニングレポート</div>
+    <p>本レポートは公開情報をもとにしたAI生成レポートであり、投資助言ではありません。</p>
+    <p style="margin-top:6px;">Powered by Cowork &middot; <a href="https://nakaz0415.github.io/nakaz0417/archive.html">Past Reports</a></p>
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=nakaz0415.nakaz0417&left_color=%2321344f&right_color=%23b5472a&left_text=Total%20Visitors" alt="visitor count" style="height:22px; vertical-align:middle; margin-top:8px;">
+  </div>
+</footer>
+
+<script>
+(function() {
+  const configs = [
+    { id: 'wave1', color1: '#21344f', color2: '#f7f3ea', freq: 0.018, amp: 28, speed: 0.012, phase: 0 },
+    { id: 'wave2', color1: '#f7f3ea', color2: '#21344f', freq: 0.022, amp: 24, speed: 0.009, phase: 1.5 },
+    { id: 'wave3', color1: '#21344f', color2: '#f7f3ea', freq: 0.016, amp: 30, speed: 0.014, phase: 3.0 },
+    { id: 'wave4', color1: '#f7f3ea', color2: '#21344f', freq: 0.020, amp: 26, speed: 0.011, phase: 4.5 },
+  ];
+  configs.forEach(cfg => {
+    const canvas = document.getElementById(cfg.id);
+    if (!canvas) return;
+    const ctx = canvas.getContext('2d');
+    let t = 0, rafId = null, active = false;
+    function resize() { canvas.width = canvas.offsetWidth || window.innerWidth; canvas.height = canvas.offsetHeight || 80; }
+    function draw() {
+      if (!active) return;
+      resize();
+      const w = canvas.width, h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = cfg.color1; ctx.fillRect(0, 0, w, h / 2);
+      ctx.beginPath(); ctx.moveTo(0, h / 2);
+      for (let x = 0; x <= w; x++) {
+        const y = h / 2 + Math.sin(x * cfg.freq + t + cfg.phase) * cfg.amp + Math.sin(x * cfg.freq * 1.7 + t * 0.8 + cfg.phase) * (cfg.amp * 0.4);
+        ctx.lineTo(x, y);
+      }
+      ctx.lineTo(w, h); ctx.lineTo(0, h); ctx.closePath();
+      ctx.fillStyle = cfg.color2; ctx.fill();
+      t += cfg.speed; rafId = requestAnimationFrame(draw);
+    }
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (e.isIntersecting && !active) { active = true; draw(); }
+        else if (!e.isIntersecting) { active = false; if (rafId) cancelAnimationFrame(rafId); }
+      });
+    }, { threshold: 0.01 });
+    obs.observe(canvas);
+    window.addEventListener('resize', resize);
+    resize();
+  });
+})();
+</script>
+</body>
+</html>
