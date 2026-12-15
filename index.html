@@ -3,239 +3,218 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>米国市場 モーニングレポート | 2026.12.15</title>
+<title>米国市場 モーニングレポート | 2026.12.16</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f3ea;--fg:#1a2230;--primary:#21344f;--accent:#b5472a;--border:#d6cfc4;--muted:#5d6675;--up:#2e8b57;--down:#b5472a;}
-*{box-sizing:border-box;margin:0;padding:0;}
-body{background:var(--bg);color:var(--fg);font-family:'Noto Sans JP',sans-serif;line-height:1.8;font-size:15px;}
-a{color:var(--accent);}
-.container{max-width:1160px;margin:0 auto;padding:0 24px;}
-.site-header{background:var(--primary);color:#fff;}
-.header-top{padding:26px 0 22px;}
-.header-flex{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;}
-.brand{font-family:'Noto Sans JP',sans-serif;font-weight:900;font-size:34px;letter-spacing:0.04em;line-height:1.1;}
-.brand .accent{color:#d9a17a;font-weight:700;}
-.brand-sub{font-size:11px;letter-spacing:0.35em;margin-top:8px;color:rgba(255,255,255,0.65);text-transform:uppercase;}
-.dateline{text-align:right;font-size:12px;letter-spacing:0.18em;color:rgba(255,255,255,0.85);}
-.dateline .big{font-family:'Noto Sans JP',sans-serif;font-size:24px;font-weight:700;display:block;letter-spacing:0.04em;margin-bottom:4px;}
-.ticker-bar{overflow:hidden;white-space:nowrap;background:rgba(0,0,0,0.25);padding:9px 0;}
-.ticker-inner{display:inline-block;animation:ticker 32s linear infinite;}
-.ticker-inner span{display:inline-block;margin:0 38px;font-size:12px;letter-spacing:0.07em;color:rgba(255,255,255,0.88);}
-.ticker-inner span .tick-label{color:rgba(255,255,255,0.5);margin-right:6px;}
-.ticker-inner span span{margin:0;}
-.tick-up{color:#5cd47b;font-weight:700;}
-.tick-down{color:#f27a6c;font-weight:700;}
-@keyframes ticker{from{transform:translateX(0);}to{transform:translateX(-50%);}}
-.hero{height:340px;position:relative;overflow:hidden;background:linear-gradient(135deg,#21344f 0%,#2c4466 45%,#7a3a28 100%);color:#fff;display:flex;align-items:center;}
-.hero::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,0.04) 0 1px,transparent 1px 80px),repeating-linear-gradient(0deg,rgba(255,255,255,0.04) 0 1px,transparent 1px 60px);}
-.hero svg{position:absolute;right:0;bottom:0;width:60%;height:75%;opacity:0.35;}
-.hero .container{position:relative;z-index:2;}
-.hero-kicker{display:inline-block;background:var(--accent);font-size:12px;letter-spacing:0.2em;padding:4px 12px;margin-bottom:16px;font-weight:700;}
-.hero h1{font-size:34px;font-weight:900;line-height:1.35;max-width:800px;}
-.hero p{margin-top:14px;max-width:720px;color:rgba(255,255,255,0.85);font-size:15px;}
-canvas.wave{display:block;width:100%;height:80px;}
-section{padding:48px 0;}
-.sec-title{font-size:13px;letter-spacing:0.3em;color:var(--accent);font-weight:700;text-transform:uppercase;margin-bottom:6px;}
-.sec-head{font-size:26px;font-weight:900;color:var(--primary);margin-bottom:24px;border-bottom:2px solid var(--primary);padding-bottom:10px;}
-.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;}
-.grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
-.card{background:#fff;border:1px solid var(--border);padding:22px;border-top:4px solid var(--primary);}
-.card .num{font-size:34px;font-weight:900;color:var(--accent);line-height:1;}
-.card h3{font-size:17px;color:var(--primary);margin:10px 0 8px;line-height:1.5;}
-.card p{font-size:14px;color:var(--muted);}
-.lead{display:grid;grid-template-columns:2fr 1fr;gap:32px;}
-.lead-body p{margin-bottom:16px;}
-.lead-body h2{font-size:24px;color:var(--primary);line-height:1.5;margin-bottom:16px;}
-.watch{background:#fff;border:1px solid var(--border);padding:22px;border-left:4px solid var(--accent);}
-.watch h3{font-size:15px;letter-spacing:0.15em;color:var(--accent);margin-bottom:12px;}
-.watch ul{list-style:none;}
-.watch li{padding:9px 0;border-bottom:1px dashed var(--border);font-size:14px;}
-.watch li b{color:var(--primary);display:block;font-size:12px;letter-spacing:0.08em;}
-.asset{background:#fff;border:1px solid var(--border);padding:20px;text-align:center;}
-.asset .label{font-size:12px;letter-spacing:0.2em;color:var(--muted);}
-.asset .val{font-size:28px;font-weight:900;color:var(--primary);margin:6px 0;}
-.asset .chg{font-weight:700;}
-.up{color:var(--up);} .down{color:var(--down);}
-.asset .note{font-size:12px;color:var(--muted);margin-top:6px;}
-.focus-dark{background:var(--primary);}
-.stock{background:#fff;border:1px solid var(--border);padding:22px;}
-.stock .tk{font-size:13px;letter-spacing:0.2em;color:var(--accent);font-weight:700;}
-.stock h3{font-size:19px;color:var(--primary);margin:4px 0;}
-.stock .move{font-size:22px;font-weight:900;margin:6px 0 10px;}
-.stock p{font-size:14px;color:var(--muted);}
-.short{background:var(--primary);color:#fff;}
-.short .sec-title{color:#d9a17a;}
-.short .sec-head{color:#fff;border-color:rgba(255,255,255,0.4);}
-.short ol{padding-left:24px;}
-.short li{margin-bottom:12px;font-size:16px;}
-.refs ul{list-style:none;}
-.refs li{padding:6px 0;border-bottom:1px solid var(--border);font-size:14px;}
-.site-footer{background:var(--primary);color:rgba(255,255,255,0.75);padding:34px 0;text-align:center;font-size:13px;}
-.site-footer a{color:#d9a17a;}
-.foot-brand{font-weight:900;font-size:20px;color:#fff;margin-bottom:8px;letter-spacing:0.04em;}
-@media(max-width:860px){.grid3,.grid4,.lead{grid-template-columns:1fr;}.hero h1{font-size:25px;}.brand{font-size:26px;}.dateline{text-align:left;}}
+:root { --bg:#f7f3ea; --fg:#1a2230; --primary:#21344f; --accent:#b5472a; --border:#d6cfc4; --muted:#6b6f78; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Noto Sans JP', sans-serif; background: var(--bg); color: var(--fg); line-height: 1.8; }
+a { color: var(--accent); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+header { background: var(--primary); color: #fff; }
+.head-top { display: flex; justify-content: space-between; align-items: flex-end; padding: 30px 0 22px; gap: 20px; flex-wrap: wrap; }
+.brand { font-family: 'Noto Sans JP', sans-serif; font-weight: 900; font-size: 34px; letter-spacing: 0.04em; line-height: 1.1; }
+.brand .accent { color: #d9a17a; font-weight: 700; }
+.brand-sub { font-size: 11px; letter-spacing: 0.35em; margin-top: 8px; color: rgba(255,255,255,0.65); text-transform: uppercase; }
+.dateline { text-align: right; font-size: 12px; letter-spacing: 0.18em; color: rgba(255,255,255,0.85); }
+.dateline .big { font-family: 'Noto Sans JP', sans-serif; font-size: 24px; font-weight: 700; display: block; letter-spacing: 0.04em; margin-bottom: 4px; }
+.ticker-bar { overflow: hidden; white-space: nowrap; background: rgba(0,0,0,0.25); padding: 9px 0; }
+.ticker-inner { display: inline-block; animation: ticker 32s linear infinite; }
+.ticker-inner span { display: inline-block; margin: 0 38px; font-size: 12px; letter-spacing: 0.07em; color: rgba(255,255,255,0.88); }
+.ticker-inner span .tick-label { color: rgba(255,255,255,0.5); margin-right: 6px; }
+.tick-up { color: #5cd47b; font-weight: 700; }
+.tick-down { color: #f27a6c; font-weight: 700; }
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.hero { height: 340px; background: linear-gradient(135deg, #21344f 0%, #2d4566 55%, #b5472a 140%); color: #fff; display: flex; align-items: center; }
+.hero .kicker { font-size: 12px; letter-spacing: 0.3em; color: #d9a17a; text-transform: uppercase; margin-bottom: 14px; }
+.hero h1 { font-size: 38px; font-weight: 900; line-height: 1.35; max-width: 860px; }
+.hero p { margin-top: 16px; font-size: 15px; color: rgba(255,255,255,0.82); max-width: 780px; }
+canvas.wave { display: block; width: 100%; height: 80px; }
+section { padding: 56px 0; }
+.sec-title { font-size: 13px; letter-spacing: 0.3em; color: var(--accent); text-transform: uppercase; font-weight: 700; margin-bottom: 8px; }
+.sec-h { font-size: 26px; font-weight: 900; color: var(--primary); margin-bottom: 28px; }
+.grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.grid4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.card { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 24px; }
+.card h3 { font-size: 17px; color: var(--primary); margin-bottom: 10px; line-height: 1.5; }
+.card .num { font-size: 13px; color: var(--accent); font-weight: 700; letter-spacing: 0.15em; margin-bottom: 6px; }
+.card p { font-size: 14px; color: #333a46; }
+.lead { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; }
+.lead-body p { margin-bottom: 16px; font-size: 15.5px; }
+.lead-body h2 { font-size: 24px; color: var(--primary); margin-bottom: 16px; line-height: 1.5; }
+.watch { background: #fff; border-left: 4px solid var(--accent); border-radius: 6px; padding: 22px 24px; }
+.watch h4 { font-size: 14px; letter-spacing: 0.2em; color: var(--accent); margin-bottom: 12px; }
+.watch li { list-style: none; font-size: 14px; padding: 9px 0; border-bottom: 1px dashed var(--border); }
+.watch li:last-child { border-bottom: none; }
+.watch li b { color: var(--primary); }
+.asset { background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 20px; text-align: center; margin-top: 34px; }
+.asset .name { font-size: 12px; letter-spacing: 0.2em; color: var(--muted); }
+.asset .val { font-size: 26px; font-weight: 900; color: var(--primary); margin: 6px 0; }
+.asset .chg { font-size: 14px; font-weight: 700; }
+.up { color: #1f8a46; } .down { color: #c0392b; }
+.dark { background: var(--primary); color: #fff; }
+.dark .sec-h { color: #fff; }
+.dark .sec-title { color: #d9a17a; }
+.stock .ticker { font-size: 12px; letter-spacing: 0.2em; color: var(--muted); }
+.stock .price { font-size: 22px; font-weight: 900; color: var(--primary); }
+.short ol { padding-left: 22px; }
+.short li { font-size: 16px; padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.15); }
+.refs li { font-size: 13px; margin: 6px 0 6px 18px; }
+footer { background: var(--primary); color: rgba(255,255,255,0.8); padding: 40px 0; text-align: center; font-size: 13px; }
+.foot-brand { font-weight: 900; font-size: 20px; color: #fff; margin-bottom: 10px; letter-spacing: 0.04em; }
+footer a { color: #d9a17a; }
+footer img { margin-top: 14px; }
+@media (max-width: 860px) {
+  .grid3, .grid4, .lead { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 26px; }
+  .hero { height: auto; padding: 50px 0; }
+  .brand { font-size: 26px; }
+  .dateline { text-align: left; }
+}
 </style>
 </head>
 <body>
-<header class="site-header">
-  <div class="header-top">
-    <div class="container header-flex">
-      <div>
-        <div class="brand">米国市場 <span class="accent">モーニングレポート</span></div>
-        <div class="brand-sub">U.S. Markets Morning Edition &middot; Curated by AI Research</div>
-      </div>
-      <div class="dateline">
-        <span class="big">2026年12月15日(火)</span>
-        前営業日 12月14日(月) 終値ベース
-      </div>
+<header>
+  <div class="wrap head-top">
+    <div>
+      <div class="brand">米国市場 <span class="accent">モーニングレポート</span></div>
+      <div class="brand-sub">U.S. Markets Morning Edition · Curated by AI Research</div>
+    </div>
+    <div class="dateline">
+      <span class="big">2026年12月16日(水)</span>
+      前営業日：2026年12月15日(火) 終値ベース
     </div>
   </div>
   <div class="ticker-bar">
     <div class="ticker-inner">
-      <span><span class="tick-label">S&amp;P 500</span><span class="tick-down">6,984.58 -1.15%</span></span>
-      <span><span class="tick-label">NASDAQ</span><span class="tick-down">23,308.75 -1.18%</span></span>
-      <span><span class="tick-label">DOW</span><span class="tick-down">48,499.55 -1.01%</span></span>
-      <span><span class="tick-label">US 2Y</span>4.78%</span>
-      <span><span class="tick-label">US 10Y</span>4.90%</span>
-      <span><span class="tick-label">US 30Y</span>5.28%</span>
-      <span><span class="tick-label">JGB 10Y</span>2.56%</span>
-      <span><span class="tick-label">WTI</span><span class="tick-up">$77.41</span></span>
-      <span><span class="tick-label">VIX</span><span class="tick-down">24.50</span></span>
-      <span><span class="tick-label">USD/JPY</span>161.6</span>
-      <span><span class="tick-label">JPM</span><span class="tick-down">-2.9%</span></span>
-      <span><span class="tick-label">BAC</span><span class="tick-down">-2.5%</span></span>
-      <span><span class="tick-label">S&amp;P 500</span><span class="tick-down">6,984.58 -1.15%</span></span>
-      <span><span class="tick-label">NASDAQ</span><span class="tick-down">23,308.75 -1.18%</span></span>
-      <span><span class="tick-label">DOW</span><span class="tick-down">48,499.55 -1.01%</span></span>
-      <span><span class="tick-label">US 2Y</span>4.78%</span>
-      <span><span class="tick-label">US 10Y</span>4.90%</span>
-      <span><span class="tick-label">US 30Y</span>5.28%</span>
-      <span><span class="tick-label">JGB 10Y</span>2.56%</span>
-      <span><span class="tick-label">WTI</span><span class="tick-up">$77.41</span></span>
-      <span><span class="tick-label">VIX</span><span class="tick-down">24.50</span></span>
-      <span><span class="tick-label">USD/JPY</span>161.6</span>
-      <span><span class="tick-label">JPM</span><span class="tick-down">-2.9%</span></span>
-      <span><span class="tick-label">BAC</span><span class="tick-down">-2.5%</span></span>
+      <span><span class="tick-label">US 2Y</span>4.75% <span class="tick-up">▲0.02</span></span>
+      <span><span class="tick-label">US 10Y</span>4.84% <span class="tick-down">▼0.02</span></span>
+      <span><span class="tick-label">US 30Y</span>5.25% <span class="tick-up">▲0.02</span></span>
+      <span><span class="tick-label">JGB 10Y</span>2.56% <span class="tick-up">▲0.02</span></span>
+      <span><span class="tick-label">S&amp;P 500</span>6,893.46 <span class="tick-down">▼1.30%</span></span>
+      <span><span class="tick-label">VIX</span>24.88 <span class="tick-up">▲1.10%</span></span>
+      <span><span class="tick-label">NVDA</span>$119.13 <span class="tick-down">▼3.63%</span></span>
+      <span><span class="tick-label">ORCL</span>$108.35 <span class="tick-up">▲9.89%</span></span>
+      <span><span class="tick-label">US 2Y</span>4.75% <span class="tick-up">▲0.02</span></span>
+      <span><span class="tick-label">US 10Y</span>4.84% <span class="tick-down">▼0.02</span></span>
+      <span><span class="tick-label">US 30Y</span>5.25% <span class="tick-up">▲0.02</span></span>
+      <span><span class="tick-label">JGB 10Y</span>2.56% <span class="tick-up">▲0.02</span></span>
+      <span><span class="tick-label">S&amp;P 500</span>6,893.46 <span class="tick-down">▼1.30%</span></span>
+      <span><span class="tick-label">VIX</span>24.88 <span class="tick-up">▲1.10%</span></span>
+      <span><span class="tick-label">NVDA</span>$119.13 <span class="tick-down">▼3.63%</span></span>
+      <span><span class="tick-label">ORCL</span>$108.35 <span class="tick-up">▲9.89%</span></span>
     </div>
   </div>
 </header>
 
 <div class="hero">
-  <svg viewBox="0 0 600 300" preserveAspectRatio="none"><polyline fill="none" stroke="#f7f3ea" stroke-width="4" points="0,60 60,80 110,70 160,120 210,100 260,170 300,150 350,210 390,190 430,230 470,200 520,255 560,240 600,280"/></svg>
-  <div class="container">
-    <span class="hero-kicker">TODAY'S HEADLINE</span>
-    <h1>朝高後に失速、S&amp;P500は1.2%安で再び「調整局面」入り ― 銀行株が重荷</h1>
-    <p>一時+0.9%まで上昇したS&amp;P500は午後に崩れ、6,984.58で終了。10月6日の最高値から10.7%下落し、11月20日以来となる調整水準での引け。利上げ長期化への警戒から銀行株が売られ、VIXは24台に上昇した。</p>
+  <div class="wrap">
+    <div class="kicker">Today's Headline</div>
+    <h1>コアPPI上振れで利上げ観測再燃、ダウは786ドル安で年初来マイナス圏へ</h1>
+    <p>オラクルの好決算も相場を支えきれず、S&amp;P500は1.30%安。エヌビディアは2025年5月以来の安値を更新し、AI関連株への懐疑が一段と強まった。</p>
   </div>
 </div>
 
-<canvas class="wave" id="wave1"></canvas>
+<canvas id="wave1" class="wave"></canvas>
 
 <section>
-  <div class="container">
+  <div class="wrap">
     <div class="sec-title">Quick Reading</div>
-    <div class="sec-head">今日の3大ポイント</div>
+    <div class="sec-h">3分で読む昨夜の米国市場</div>
     <div class="grid3">
-      <div class="card"><div class="num">01</div><h3>S&amp;P500、最高値から10%超の下落</h3><p>朝方の上昇を帳消しにして1.15%安。先週木曜の2.9%急落に続き、最高値（10/6）比10.7%安と調整局面に。ダウは494ドル安、ナスダックも1.18%安。</p></div>
-      <div class="card"><div class="num">02</div><h3>銀行株が下げを主導</h3><p>高金利が景気・信用コストに響くとの懸念からJPモルガン（-2.9%）、バンカメ（約-2.5%）、ウェルズ・ファーゴ（約-2.1%）が下落。JPMは8月の最高値から約19%安。</p></div>
-      <div class="card"><div class="num">03</div><h3>FRB利上げ後も「2027年追加利上げ」を意識</h3><p>12/9のFOMCで政策金利は4.00–4.25%へ引き上げ。ドットは2027年に2回の追加利上げを示唆。2年債は4.78%前後で高止まりし、利回り曲線はフラット化。</p></div>
+      <div class="card"><div class="num">01</div><h3>主要3指数そろって下落</h3><p>ダウは5日続落で47,713.51ドル（-1.62%）。2025年末終値を下回り、ナスダックも年初来マイナスに転落。S&amp;P500の年初来上昇率は1%未満に縮小した。</p></div>
+      <div class="card"><div class="num">02</div><h3>インフレ警戒で追加利上げ観測</h3><p>11月PPIは総合が前月比-0.1%と鈍化したが、コアは+0.4%と予想（+0.2%）を上回った。NY連銀ウィリアムズ総裁は来年の追加引き締めに言及し、1月利上げ確率は約85%とされる。</p></div>
+      <div class="card"><div class="num">03</div><h3>AI銘柄に明暗</h3><p>オラクルはクラウド売上の急伸で+9.89%と急騰。一方でエヌビディアは-3.63%と年初来安値を更新し、10月高値から時価総額は約半減した。</p></div>
     </div>
   </div>
 </section>
 
-<section style="padding-top:0;">
-  <div class="container lead">
-    <div class="lead-body">
-      <div class="sec-title">Lead Story</div>
-      <h2>「利上げ継続」と「AI経済の持続性」、二つの不安が相場の上値を抑える</h2>
-      <p>14日の米国株は、寄り付き直後こそ先週末の反発を引き継いで買いが先行したものの、昼過ぎから売りが優勢となり主要3指数がそろって約1%下落した。S&amp;P500は81.59ポイント安の6,984.58と7,000の大台を割り込み、10月6日の過去最高値からの下落率は10.7%に拡大。年初来の上昇率は約2%まで縮小している。</p>
-      <p>下げを主導したのは金融株だ。FRBはウォーシュ議長の下、12月9日に0.25%の利上げを決定し、政策金利を4.00〜4.25%とした。経済見通しでは2027年に2回の追加利上げが示されており、高金利の長期化が景気を冷やし、貸し倒れ増加や借り入れ需要の減退を招くとの警戒が広がっている。JPモルガンは2.9%下落し、8月の最高値から2割近く水準を切り下げた。</p>
-      <p>先週木曜にS&amp;P500が2.9%急落した背景には、金利上昇懸念に加えて「AI経済の底堅さ」への疑念があった。この日もAI関連株の一部は上昇したが朝方の上げ幅を縮小。引け後には注目のオラクルが決算を発表し、フリーキャッシュフローが244億ドルのマイナスとなるなどAI投資負担の重さが改めて浮き彫りになった。</p>
-      <p>債券市場では10年債利回りが4.90%前後、30年債が5.28%前後と小動き。原油はイラン情勢の緊張緩和期待で先週大きく下げた後、WTIは77ドル台で小幅高にとどまった。ドル円は161円台後半、ビットコインは4万6千ドル台まで下落するなどリスク資産全般に慎重ムードが漂う。</p>
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-title">Lead Story</div>
+    <div class="lead">
+      <div class="lead-body">
+        <h2>反発の試みが再び失速、利上げとAI投資への懸念が重しに</h2>
+        <p>15日の米国株式市場は、朝方こそオラクルの決算を好感して買いが先行し、ダウは一時200ドル超上昇した。しかし午前8時半に発表された11月の生産者物価指数（PPI）でコア指数が前月比+0.4%と市場予想を上回ると、根強いインフレへの警戒が台頭。午後には売りが広がり、主要指数は安値圏で取引を終えた。</p>
+        <p>S&amp;P500は91.12ポイント安の6,893.46と、11月に入った調整局面から抜け出せていない。セクター別ではS&amp;P11業種すべてが下落し、ラッセル2000も1.27%安と小型株まで売りが波及した。ダウは2日連続で大幅安となり、年初来でもマイナスに沈んだ。</p>
+        <p>FRBは先週利上げを実施したばかりだが、NY連銀のウィリアムズ総裁は来年も「ある程度の追加引き締め」が適切になる公算が大きいと発言。セントルイス連銀のムサレム総裁も追加利上げの必要性を述べており、市場では1月会合での利上げがほぼ織り込まれつつある。一方、米10年債利回りは4.84%前後とやや低下し、債券市場は株式ほど悲観に傾いていない。</p>
+        <p>原油はWTIが1バレル75ドル台に下落。湾岸地域からの輸出回復で供給不安が和らぎ、12月8日の150ドルの最高値からは半値水準となった。恐怖指数VIXは24.88と高止まりしており、年末にかけても値動きの荒い展開が続きそうだ。</p>
+      </div>
+      <aside class="watch">
+        <h4>TODAY'S WATCH</h4>
+        <ul>
+          <li><b>FRB高官発言</b><br>1月利上げ観測（約85%）を後押しするか、牽制するか</li>
+          <li><b>エヌビディアの下値</b><br>AI関連株の売りが一巡するかが指数の方向を左右</li>
+          <li><b>米長期金利</b><br>10年債4.8%台、30年債5.2%台の推移と住宅ローン金利への波及</li>
+          <li><b>日銀・円相場</b><br>JGB10年2.56%。日米金利差とドル円の動向</li>
+          <li><b>12/18 消費者心理指標</b><br>年末商戦と個人消費の勢いを確認</li>
+        </ul>
+      </aside>
     </div>
-    <aside class="watch">
-      <h3>TODAY'S WATCH</h3>
-      <ul>
-        <li><b>決算反応</b>オラクル（ORCL）の決算を受けた時間外・本日の値動きとAI関連株への波及</li>
-        <li><b>今週の米指標</b>生産者物価指数（PPI）、小売売上高 ― 追加利上げ観測を左右</li>
-        <li><b>中央銀行ウィーク</b>ECB理事会（12/17）、日銀会合（12/17–18）、英中銀</li>
-        <li><b>決算</b>マイクロン（MU）、ナイキ（NKE）が今週発表予定</li>
-        <li><b>ボラティリティ</b>VIX 24.50 ― 25超えが定着するかに注目</li>
-      </ul>
-    </aside>
-  </div>
-</section>
-
-<section style="padding-top:0;">
-  <div class="container">
-    <div class="sec-title">Asset Overview</div>
-    <div class="sec-head">主要アセット</div>
     <div class="grid4">
-      <div class="asset"><div class="label">S&amp;P 500</div><div class="val">6,984.58</div><div class="chg down">-81.59（-1.15%）</div><div class="note">最高値比 -10.7%</div></div>
-      <div class="asset"><div class="label">NASDAQ</div><div class="val">23,308.75</div><div class="chg down">-279.21（-1.18%）</div><div class="note">年初来 +0.3%</div></div>
-      <div class="asset"><div class="label">WTI原油</div><div class="val">$77.41</div><div class="chg up">+0.21（+0.27%）</div><div class="note">ブレント $84.78</div></div>
-      <div class="asset"><div class="label">米10年債</div><div class="val">4.90%</div><div class="chg">ほぼ横ばい</div><div class="note">2Y 4.78% / 30Y 5.28%</div></div>
+      <div class="asset"><div class="name">S&amp;P 500</div><div class="val">6,893.46</div><div class="chg down">▼91.12 (-1.30%)</div></div>
+      <div class="asset"><div class="name">NASDAQ</div><div class="val">23,106.43</div><div class="chg down">▼202.32 (-0.87%)</div></div>
+      <div class="asset"><div class="name">WTI原油</div><div class="val">$75.85</div><div class="chg down">▼1.67 (-2.15%)</div></div>
+      <div class="asset"><div class="name">米10年債利回り</div><div class="val">4.84%</div><div class="chg down">▼0.02pt</div></div>
     </div>
   </div>
 </section>
 
-<canvas class="wave" id="wave2"></canvas>
+<canvas id="wave2" class="wave"></canvas>
 
-<section class="focus-dark">
-  <div class="container">
-    <div class="sec-title" style="color:#d9a17a;">Finance Focus</div>
-    <div class="sec-head" style="color:#fff;border-color:rgba(255,255,255,0.4);">注目銘柄</div>
+<section class="dark">
+  <div class="wrap">
+    <div class="sec-title">Finance Focus</div>
+    <div class="sec-h">注目銘柄</div>
     <div class="grid3">
-      <div class="stock"><div class="tk">JPM</div><h3>JPモルガン・チェース</h3><div class="move down">-2.9%</div><p>銀行株安の筆頭。高金利の長期化による景気減速・信用コスト増への懸念が重荷となり、8月の最高値から約19%下落。金融セクター全体の地合い悪化を象徴。</p></div>
-      <div class="stock"><div class="tk">ORCL</div><h3>オラクル</h3><div class="move up">+1.5%（通常取引）</div><p>引け後に決算を発表。フリーキャッシュフローは244億ドルのマイナスと、AIデータセンター投資の負担が鮮明に。本日の株価反応はAIインフラ銘柄全体のセンチメントを左右する。</p></div>
-      <div class="stock"><div class="tk">MU</div><h3>マイクロン・テクノロジー</h3><div class="move">今週決算</div><p>AI向けメモリー需要の強さを測る今週の重要イベント。AI経済の持続性に疑念が出る中、HBM需要と設備投資計画のコメントが半導体株の方向感を決める可能性。</p></div>
+      <div class="card stock"><div class="ticker">ORCL · ORACLE</div><div class="price">$108.35 <span class="up" style="font-size:15px">▲9.89%</span></div><h3>クラウド急伸で急騰</h3><p>第2四半期売上高は前年比38%増の220.9億ドルで予想を上回り、調整後EPSは2.04ドル。強気の売上見通しとOpenAI向けテキサスのデータセンター完成が、AIインフラ投資への懸念を和らげた。</p></div>
+      <div class="card stock"><div class="ticker">NVDA · NVIDIA</div><div class="price">$119.13 <span class="down" style="font-size:15px">▼3.63%</span></div><h3>2025年5月以来の安値</h3><p>52週安値を更新し、時価総額は10月のピークから約2.9兆ドル減と半減。データセンター案件の資金調達難などが報じられ、AI投資の採算性への疑念が売りを誘っている。</p></div>
+      <div class="card stock"><div class="ticker">NET · CLOUDFLARE</div><div class="price">AI関連の大型契約</div><h3>86億ドル規模の契約で上昇</h3><p>AI関連の大型契約を材料に寄り付きから買われた。相場全体が崩れるなか、実需を伴うAI案件を持つ銘柄に資金が向かう選別色が鮮明になっている。</p></div>
     </div>
   </div>
 </section>
 
-<canvas class="wave" id="wave3"></canvas>
+<canvas id="wave3" class="wave"></canvas>
 
-<section class="short">
-  <div class="container">
+<section class="dark short">
+  <div class="wrap">
     <div class="sec-title">Short Version</div>
-    <div class="sec-head">3分で読む要約</div>
+    <div class="sec-h">要点まとめ</div>
     <ol>
-      <li>S&amp;P500は1.15%安の6,984.58。朝高後に失速し、最高値比10.7%安の調整局面に。</li>
-      <li>ダウは494ドル安（-1.01%）、ナスダックは1.18%安。銀行株、特にJPモルガン（-2.9%）が重荷。</li>
-      <li>FRBは12/9に政策金利を4.00–4.25%へ引き上げ、2027年も2回の利上げを示唆。2年債4.78%、10年債4.90%前後。</li>
-      <li>VIXは24.50へ上昇。WTIは77ドル台で小幅高、ビットコインは4万6千ドル台へ下落。</li>
-      <li>今週はPPI・小売売上高、ECB・日銀会合、マイクロン決算に注目。オラクル決算の消化も焦点。</li>
+      <li>ダウ-1.62%、S&amp;P500-1.30%、ナスダック-0.87%。ダウとナスダックは年初来マイナスに。</li>
+      <li>11月コアPPIが前月比+0.4%と上振れ、1月のFRB追加利上げ観測が強まる。</li>
+      <li>オラクルは決算好感で+9.89%、エヌビディアは-3.63%で年初来安値。</li>
+      <li>米10年債4.84%、2年債4.75%、30年債5.25%。JGB10年は2.56%。</li>
+      <li>WTIは75ドル台に下落、VIXは24.88と警戒水準が続く。</li>
     </ol>
   </div>
 </section>
 
-<canvas class="wave" id="wave4"></canvas>
+<canvas id="wave4" class="wave"></canvas>
 
-<section class="refs">
-  <div class="container">
+<section>
+  <div class="wrap refs">
     <div class="sec-title">References</div>
-    <div class="sec-head">参考ソース</div>
     <ul>
-      <li><a href="https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-monday-12-14-2026" target="_blank" rel="noopener">AP: How major US stock indexes fared Monday 12/14/2026（WTOP）</a></li>
-      <li><a href="https://www.toledoblade.com/business/stock-market/2026/12/14/sp-500-drops-1-percent-after-early-gain-us-stocks-quickly-evaporates/stories/20261214098" target="_blank" rel="noopener">AP: S&amp;P 500 drops 1.2% after an early gain quickly evaporates（Toledo Blade）</a></li>
-      <li><a href="https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026" target="_blank" rel="noopener">S&amp;P 500 back in a correction as early rally dies（The Company Chronicle）</a></li>
-      <li><a href="https://www.wol.com/2026/12/14/treasury-yields-bonds-fed-html/" target="_blank" rel="noopener">U.S. Treasury yields waver as investors weigh further rate hikes</a></li>
-      <li><a href="https://www.opb.org/article/2026/12/09/federal-reserve-raises-interest-rate-despite-trump-pressure/" target="_blank" rel="noopener">NPR: The Federal Reserve raises key interest rate（OPB）</a></li>
-      <li><a href="https://www.cnbc.com/quotes/JP10Y" target="_blank" rel="noopener">CNBC: Japan 10 Year Bond (JP10Y)</a></li>
-      <li><a href="https://www.stocktitan.net/articles/stock-market-today-live-december-14-2026" target="_blank" rel="noopener">Stock Market Today, December 14, 2026（StockTitan）</a></li>
+      <li><a href="https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html">How major US stock indexes fared Tuesday 12/15/2026 — Yahoo Finance / AP</a></li>
+      <li><a href="https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html">Stock market today: Dow erases 2026 gains — Yahoo Finance</a></li>
+      <li><a href="https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains">investingLive Americas FX news wrap 15 Dec</a></li>
+      <li><a href="https://stocksandnews.com/market-update/2026/12/15/tues-dec-15-2026/">Tues., Dec. 15, 2026 — StocksandNews</a></li>
+      <li><a href="https://tradingeconomics.com/united-states/government-bond-yield">US 10 Year Treasury Yield — Trading Economics</a></li>
+      <li><a href="https://tradingeconomics.com/japan/government-bond-yield">Japan 10 Year Government Bond Yield — Trading Economics</a></li>
+      <li><a href="https://www.macrotrends.net/1369/crude-oil-price-history-chart">Crude Oil Prices — Macrotrends</a></li>
     </ul>
   </div>
 </section>
 
-<footer class="site-footer">
-  <div class="container">
+<footer>
+  <div class="wrap">
     <div class="foot-brand">米国市場 モーニングレポート</div>
     <p>本レポートは公開情報をもとにしたAI生成レポートであり、投資助言ではありません。</p>
-    <p style="margin-top:6px;">Powered by Cowork &middot; <a href="https://nakaz0415.github.io/nakaz0417/archive.html">Past Reports</a></p>
-    <img src="https://visitor-badge.laobi.icu/badge?page_id=nakaz0415.nakaz0417&left_color=%2321344f&right_color=%23b5472a&left_text=Total%20Visitors" alt="visitor count" style="height:22px; vertical-align:middle; margin-top:8px;">
+    <p>Powered by Cowork · <a href="https://nakaz0415.github.io/nakaz0417/archive.html">Past Reports</a></p>
+    <img src="https://visitor-badge.laobi.icu/badge?page_id=nakaz0415.nakaz0417&left_color=%2321344f&right_color=%23b5472a&left_text=Total%20Visitors" alt="visitors">
   </div>
 </footer>
 
