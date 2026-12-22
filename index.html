@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>米国市場 モーニングレポート | 2026.12.22</title>
+<title>米国市場 モーニングレポート | 2026.12.23</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f7f3ea;--fg:#1a2230;--primary:#21344f;--accent:#b5472a;--border:#d6cfc4}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Noto Sans JP',sans-serif;background:var(--bg);color:var(--fg);line-height:1.8;font-size:15px}
-.w{max-width:1120px;margin:0 auto;padding:0 24px}
-header,.navy{background:var(--primary);color:#fff}
-.top{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;padding-top:28px;padding-bottom:22px}
+:root { --bg:#f7f3ea; --fg:#1a2230; --primary:#21344f; --accent:#b5472a; --border:#d6cfc4; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:'Noto Sans JP',sans-serif; background:var(--bg); color:var(--fg); line-height:1.8; }
+a { color:var(--accent); }
+.container { max-width:1120px; margin:0 auto; padding:0 24px; }
+.site-header { background:var(--primary); color:#fff; }
+.header-top { padding:26px 0; }
+.header-flex { display:flex; justify-content:space-between; align-items:flex-end; gap:20px; flex-wrap:wrap; }
 .brand { font-family: 'Noto Sans JP', sans-serif; font-weight: 900; font-size: 34px; letter-spacing: 0.04em; line-height: 1.1; }
 .brand .accent { color: #d9a17a; font-weight: 700; }
 .brand-sub { font-size: 11px; letter-spacing: 0.35em; margin-top: 8px; color: rgba(255,255,255,0.65); text-transform: uppercase; }
@@ -17,50 +19,121 @@ header,.navy{background:var(--primary);color:#fff}
 .ticker-bar { overflow: hidden; white-space: nowrap; background: rgba(0,0,0,0.25); padding: 9px 0; }
 .ticker-inner { display: inline-block; animation: ticker 32s linear infinite; }
 .ticker-inner span { display: inline-block; margin: 0 38px; font-size: 12px; letter-spacing: 0.07em; color: rgba(255,255,255,0.88); }
-.ticker-inner span .tick-label { color: rgba(255,255,255,0.5); margin: 0 6px 0 0; }
-.tick-up { color: #5cd47b; font-weight: 700; }
-.tick-down { color: #f27a6c; font-weight: 700; }
+.ticker-inner span span { margin: 0; }
+.ticker-inner span .tick-label { color: rgba(255,255,255,0.5); margin-right: 6px; }
+.ticker-inner .tick-up, .tick-up { color: #5cd47b; font-weight: 700; }
+.ticker-inner .tick-down, .tick-down { color: #f27a6c; font-weight: 700; }
 @keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-.hero{min-height:340px;display:flex;align-items:center;background:linear-gradient(120deg,#16243a,#21344f 60%,#4a3a45);color:#fff}
-.hero .w{width:100%}
-.hero h1{font-size:clamp(25px,4vw,40px);line-height:1.4;font-weight:900;margin:10px 0 14px}
-.hero p{max-width:760px;color:rgba(255,255,255,.85)}
-.tag{color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.2em}
-.hero .tag,.navy .tag{color:#d9a17a}
-canvas{display:block;width:100%;height:80px}
-section{padding:44px 0}
-h2{font-size:25px;margin:2px 0 22px}
-.g{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr);margin-top:40px}
-.card{background:#fff;color:var(--fg);border:1px solid var(--border);border-top:3px solid var(--accent);padding:22px}
-.card small{color:var(--accent);font-weight:700}.card h3{font-size:18px;margin:4px 0 8px}.card p{font-size:14px}
-.as strong{display:block;font-size:25px}.as em{font-style:normal;font-weight:700;color:#1d7a3d;font-size:14px}
-.lead{display:grid;grid-template-columns:2fr 1fr;gap:36px;margin-top:52px}.lead p{margin-bottom:16px}
-.watch{border:1px solid var(--border);padding:22px;align-self:start}.watch li{list-style:none;font-size:14px;padding:9px 0;border-top:1px solid var(--border)}.watch b{display:block;color:var(--primary)}
-.short{padding:36px}.short li{margin:0 0 10px 20px}
-.refs li{margin-left:20px;font-size:13px}a{color:inherit}
-footer{text-align:center;font-size:12px;padding:30px 24px;border-top:1px solid rgba(255,255,255,.15)}.foot-brand{font-size:18px;font-weight:900}
-@media(max-width:800px){.g,.lead{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr}.dateline{text-align:left}.brand{font-size:27px}}
+.hero { min-height:340px; display:flex; align-items:flex-end; color:#fff; padding:40px 0; background:linear-gradient(120deg,#21344f 20%,#5a4350 65%,#b5472a); }
+.hero h1 { font-size:clamp(26px,4vw,42px); line-height:1.35; max-width:860px; }
+.hero p { max-width:760px; margin-top:12px; }
+canvas { display:block; width:100%; height:80px; }
+section { padding:44px 0; }
+h2 { font-size:24px; color:var(--primary); border-bottom:2px solid var(--accent); padding-bottom:8px; margin-bottom:22px; }
+.g3,.g4 { display:grid; gap:20px; grid-template-columns:repeat(3,1fr); }
+.g4 { grid-template-columns:repeat(4,1fr); }
+.card { background:#fffdf8; border:1px solid var(--border); padding:20px; }
+.k { font-size:12px; font-weight:700; color:var(--accent); letter-spacing:.08em; }
+.card h3 { font-size:18px; line-height:1.5; margin:6px 0; }
+.card p { font-size:14px; }
+.n { font-size:28px; font-weight:900; }
+.up { color:#1d7a3a; } .down { color:#b3261e; }
+.lead { display:grid; grid-template-columns:2fr 1fr; gap:32px; }
+.lead p { margin-bottom:16px; }
+.lead h3 { margin-bottom:12px; }
+.lead li,.refs li { margin:0 0 10px 18px; font-size:14px; }
+.navy { background:var(--primary); color:#fff; }
+.navy h2 { color:#fff; }
+.navy li { margin:0 0 12px 20px; }
+.site-footer { background:var(--primary); color:rgba(255,255,255,.8); text-align:center; padding:36px 0; font-size:12px; }
+.site-footer a { color:#d9a17a; }
+.foot-brand { font-size:20px; font-weight:900; color:#fff; margin-bottom:8px; }
+@media(max-width:800px) { .g3,.lead { grid-template-columns:1fr; } .g4 { grid-template-columns:1fr 1fr; } .dateline { text-align:left; } .brand { font-size:26px; } .n { font-size:22px; } }
 </style></head><body>
-<header><div class="w top"><div><div class="brand">米国市場 <span class="accent">モーニングレポート</span></div><div class="brand-sub">U.S. Markets Morning Edition · Curated by AI Research</div></div>
-<div class="dateline"><span class="big">2026年12月22日(火)</span>前営業日 2026年12月21日(月) 終値ベース</div></div>
-<div class="ticker-bar"><div class="ticker-inner"><span><span class="tick-label">S&amp;P 500</span>7,349.16 <b class="tick-up">▲+0.66%</b></span><span><span class="tick-label">NASDAQ</span>25,017.28 <b class="tick-up">▲+0.52%</b></span><span><span class="tick-label">DOW</span>49,799.83 <b class="tick-up">▲+0.45%</b></span><span><span class="tick-label">US 2Y</span>4.858% <b class="tick-up">▲+4.7bp</b></span><span><span class="tick-label">US 10Y</span>5.014% <b class="tick-up">▲+3.8bp</b></span><span><span class="tick-label">US 30Y</span>5.400% <b class="tick-up">▲+3.5bp</b></span><span><span class="tick-label">JGB 10Y</span>2.705% <b class="tick-up">▲+1.5bp</b></span><span><span class="tick-label">WTI</span>$81.67 <b class="tick-up">▲+1.2%</b></span><span><span class="tick-label">VIX</span>16.98 <b class="tick-down">▼-2.36%</b></span><span><span class="tick-label">GOOGL</span>$290.16 <b class="tick-up">▲+2.72%</b></span><span><span class="tick-label">ANT</span>$148.50 <b class="tick-down">▼-4.24%</b></span><span><span class="tick-label">NVDA</span>$141.44 <b class="tick-up">▲+0.16%</b></span><span><span class="tick-label">S&amp;P 500</span>7,349.16 <b class="tick-up">▲+0.66%</b></span><span><span class="tick-label">NASDAQ</span>25,017.28 <b class="tick-up">▲+0.52%</b></span><span><span class="tick-label">DOW</span>49,799.83 <b class="tick-up">▲+0.45%</b></span><span><span class="tick-label">US 2Y</span>4.858% <b class="tick-up">▲+4.7bp</b></span><span><span class="tick-label">US 10Y</span>5.014% <b class="tick-up">▲+3.8bp</b></span><span><span class="tick-label">US 30Y</span>5.400% <b class="tick-up">▲+3.5bp</b></span><span><span class="tick-label">JGB 10Y</span>2.705% <b class="tick-up">▲+1.5bp</b></span><span><span class="tick-label">WTI</span>$81.67 <b class="tick-up">▲+1.2%</b></span><span><span class="tick-label">VIX</span>16.98 <b class="tick-down">▼-2.36%</b></span><span><span class="tick-label">GOOGL</span>$290.16 <b class="tick-up">▲+2.72%</b></span><span><span class="tick-label">ANT</span>$148.50 <b class="tick-down">▼-4.24%</b></span><span><span class="tick-label">NVDA</span>$141.44 <b class="tick-up">▲+0.16%</b></span></div></div></header>
-<div class="hero"><div class="w"><div class="tag">TODAY'S HEADLINE</div><h1>米国株は4日続伸、<br>長期金利5%台でも買い続く</h1><p>大型ITが相場をけん引し、S&amp;P500は7,349.16で終えた。10年債利回りは5%台に戻り、市場の関心は23日の物価指標に移っている。</p></div></div>
+<header class="site-header"><div class="header-top"><div class="container header-flex">
+<div><div class="brand">米国市場 <span class="accent">モーニングレポート</span></div>
+<div class="brand-sub">U.S. Markets Morning Edition &middot; Curated by AI Research</div></div>
+<div class="dateline"><span class="big">2026年12月23日(水)</span>前営業日 12月22日(火) 終値ベース</div>
+</div></div>
+<div class="ticker-bar"><div class="ticker-inner">
+<span><span class="tick-label">S&amp;P 500</span><span class="tick-down">-0.42%</span></span>
+<span><span class="tick-label">NASDAQ</span><span class="tick-down">-1.08%</span></span>
+<span><span class="tick-label">DOW</span><span class="tick-down">-0.04%</span></span>
+<span><span class="tick-label">US 2Y</span>4.85%</span>
+<span><span class="tick-label">US 10Y</span>5.02%</span>
+<span><span class="tick-label">US 30Y</span>5.42%</span>
+<span><span class="tick-label">JGB 10Y</span>2.71%</span>
+<span><span class="tick-label">WTI</span><span class="tick-up">$84.34 +3.27%</span></span>
+<span><span class="tick-label">VIX</span>17.35</span>
+<span><span class="tick-label">NVDA</span><span class="tick-down">-4.60%</span></span>
+<span><span class="tick-label">AMD</span><span class="tick-down">-5.80%</span></span>
+<span><span class="tick-label">MP</span><span class="tick-up">+13.95%</span></span>
+<span><span class="tick-label">S&amp;P 500</span><span class="tick-down">-0.42%</span></span>
+<span><span class="tick-label">NASDAQ</span><span class="tick-down">-1.08%</span></span>
+<span><span class="tick-label">DOW</span><span class="tick-down">-0.04%</span></span>
+<span><span class="tick-label">US 2Y</span>4.85%</span>
+<span><span class="tick-label">US 10Y</span>5.02%</span>
+<span><span class="tick-label">US 30Y</span>5.42%</span>
+<span><span class="tick-label">JGB 10Y</span>2.71%</span>
+<span><span class="tick-label">WTI</span><span class="tick-up">$84.34 +3.27%</span></span>
+<span><span class="tick-label">VIX</span>17.35</span>
+<span><span class="tick-label">NVDA</span><span class="tick-down">-4.60%</span></span>
+<span><span class="tick-label">AMD</span><span class="tick-down">-5.80%</span></span>
+<span><span class="tick-label">MP</span><span class="tick-up">+13.95%</span></span>
+</div></div></header>
+<div class="hero"><div class="container" style="width:100%"><h1>対中半導体規制とエヌビディア格下げ、ナスダックは5日ぶり反落</h1>
+<p>ダウは18ドル安とほぼ横ばい。売りは半導体に集中し、原油は中東の供給不安で3%上昇した。</p></div></div>
 <canvas id="wave1"></canvas>
-<section><div class="w"><div class="tag">QUICK READING</div><h2>3分で押さえる今朝のポイント</h2><div class="g"><div class="card"><small>01 株式</small><h3>S&amp;P500は4日続伸</h3><p>S&amp;P500は+0.66%の7,349.16、ナスダックは+0.52%、ダウは225ドル高。アルファベットなど大型ITとエネルギーが上昇を主導した。</p></div><div class="card"><small>02 金利・中銀</small><h3>米10年債が5%台を回復</h3><p>10年債は5.014%と12月9日以来の5%台。市場は1月FOMCでの0.25%利上げを8割超織り込む。日本の長期金利は2.705%。</p></div><div class="card"><small>03 コモディティ</small><h3>WTIは81ドル台へ続伸</h3><p>WTI(2月限)は+1.2%の81.67ドル。ホルムズ海峡周辺などで船舶への攻撃が続き、供給不安が2027年の供給過剰観測を上回った。</p></div></div>
-<div class="lead"><div><div class="tag">LEAD STORY</div><h2>金利上昇をこなした株高、試金石は水曜のPCE</h2>
-<p>21日の米国株は主要3指数がそろって4日続伸した。ダウは225.20ドル高の49,799.83ドル、S&amp;P500は0.66%高、ナスダック総合は0.52%高。S&amp;P500は先週、最高値から12%近く下げる場面があったが、その後の反発で6%以内まで戻した。</p>
-<p>買いの中心は大型ITだった。アルファベットが新AIモデルへの評価で2.72%高となった一方、ナスダック100に採用されたアンソロピックは4.24%安。ナスダック100指数は朝方に小幅安となる場面があり、AI関連の中でも明暗が分かれた。</p>
-<p>債券は売られ、10年債利回りは5.014%、2年債は4.858%に上昇した。FRBは12月9日に政策金利を4.00-4.25%へ引き上げ、2027年も2回の追加利上げを見込む。先物市場は1月の利上げを83-85%の確率で織り込んでいる。</p>
-<p>23日に出る11月PCEは、1月26-27日のFOMC前で最後のPCE統計となる。予想を上回れば利上げ観測が強まり、株価の重荷になりうる。クリスマス前で商いが薄く、値動きが大きくなりやすい点にも注意したい。</p></div>
-<div class="watch"><div class="tag">TODAY'S WATCH(日本時間)</div><ul><li><b>12/23(水) 0:00</b>米12月消費者信頼感(予想101.5、前月103.3)</li><li><b>12/23(水) 22:30</b>米11月PCE(コア予想 前月比+0.2%)、7-9月期GDP確報</li><li><b>12/24(木) 0:00</b>米11月新築住宅販売</li><li><b>12/25(金) 3:00</b>米株式市場 短縮取引で終了(現地24日13時)</li><li><b>12/25(金)</b>クリスマスで米市場休場</li><li><b>1/26-27</b>次回FOMC(現行4.00-4.25%)</li></ul></div></div>
-<div class="g g4"><div class="card as"><small>S&amp;P500</small><strong>7,349.16</strong><em>▲ +47.83 (+0.66%)</em><p>年初来+7.4%</p></div><div class="card as"><small>NASDAQ</small><strong>25,017.28</strong><em>▲ +129.10 (+0.52%)</em><p>年初来+7.6%</p></div><div class="card as"><small>原油 WTI 2月限</small><strong>$81.67</strong><em>▲ +0.98 (+1.2%)</em><p>ブレントは90.61ドル</p></div><div class="card as"><small>米10年債</small><strong>5.014%</strong><em>▲ +3.8bp</em><p>2年4.858%／30年5.400%</p></div></div></div></section>
+<section><div class="container"><h2>Quick Reading</h2><div class="g3">
+<div class="card"><div class="k">半導体</div><h3>輸出規制法案が議会を通過</h3><p>AI半導体の対中規制を強める法案群を下院が331対0で可決。上院は通過済みで、大統領の署名待ちとなった。</p></div>
+<div class="card"><div class="k">原油</div><h3>WTIは84.34ドルに続伸</h3><p>フーシ派がサウジアラムコ施設などへの攻撃を発表。時間外では一時85.08ドルまで上昇した。</p></div>
+<div class="card"><div class="k">景気</div><h3>消費者信頼感が92.2に急低下</h3><p>11月の102.4から10.2ポイント低下し、予想の101.5前後を大きく下回った。株安、利上げ、物価高が重荷。</p></div>
+</div></div></section>
+<section style="padding-top:0"><div class="container"><h2>Lead Story</h2><div class="lead"><div>
+<p>22日の米国株は主要3指数がそろって下落した。S&amp;P500は0.42%安の7,318.07、ナスダックは1.08%安の24,745.98。ダウは0.04%安の49,781.23にとどまり、下げはハイテクに偏った。</p>
+<p>きっかけは、先端半導体の輸出監視や密輸対策を強化する法案の議会通過である。さらにS&amp;Pグローバル・レーティングが、エヌビディアの長期格付けを「AA」から「AA-」へ引き下げた。内部統制の重大な不備と、輸出規制違反の可能性をめぐる調査が理由で、見通しは「ネガティブ」。一方、事業と財務の基盤は依然強いと評価している。</p>
+<p>債券市場は小動きで、10年債利回りは5.018%と5%台を維持した。20年債入札の応札倍率は2.80倍と前回の2.63倍を上回った。FRBは12月に0.25%の利上げを決めており、市場は1月の追加利上げを約85%織り込む。今夜のPCE物価指数が、この見方を試す材料になる。</p>
+</div><aside class="card"><h3>Today's Watch</h3><ul>
+<li><b>22:30</b> 11月PCE物価指数（コア前月比予想 +0.2%）</li><li><b>22:30</b> 7〜9月期GDP確報値、11月耐久財受注</li><li><b>24:00</b> 11月新築住宅販売</li><li>輸出規制法案への大統領署名と中国の反応</li><li>24日は米株が午後1時（日本時間25日3時）に短縮取引終了、25日は休場</li></ul></aside></div></div></section>
+<section style="padding-top:0"><div class="container"><h2>Market Snapshot</h2><div class="g4">
+<div class="card"><div class="k">S&amp;P 500</div><div class="n">7,318.07</div><b class="down">-0.42%</b><p>前日比 -31.09</p></div>
+<div class="card"><div class="k">NASDAQ</div><div class="n">24,745.98</div><b class="down">-1.08%</b><p>前日比 -271.30</p></div>
+<div class="card"><div class="k">WTI原油（2月限）</div><div class="n">$84.34</div><b class="up">+3.27%</b><p>前日比 +2.67ドル</p></div>
+<div class="card"><div class="k">米10年債</div><div class="n">5.018%</div><b class="up">+0.4bp</b><p>2年 4.850%／30年 5.416%</p></div>
+</div></div></section>
 <canvas id="wave2"></canvas>
-<section class="navy"><div class="w"><div class="tag">FINANCE FOCUS</div><h2>注目株 3銘柄</h2><div class="g"><div class="card"><small>GOOGL｜$290.16 ▲2.72%</small><h3>アルファベット</h3><p>新AIモデル「Gemini Helium」が、第三者評価で競合の上位モデルに並ぶ性能をより低いコストで示したと伝わり買われた。一時5%高まで上昇し、ダウの上昇にも大きく寄与した。</p></div><div class="card"><small>ANT｜$148.50 ▼4.24%</small><h3>アンソロピック</h3><p>ナスダック100採用の初日に7日ぶりの反落。前週末は指数連動の買いで最高値をつけており、需要一巡で一時約12%安の136.66ドルまで売られたあと下げ幅を縮めた。</p></div><div class="card"><small>NVDA｜$141.44 ▲0.16%</small><h3>エヌビディア</h3><p>朝方は約3%高まで買われたが、終値はほぼ横ばい。対中規制法案を材料に半導体製造装置株が下げ、AMDも1.54%安となるなど、半導体全体はさえなかった。</p></div></div></div></section>
+<section class="navy"><div class="container"><h2>Finance Focus</h2><div class="g3" style="color:var(--fg)">
+<div class="card"><div class="k">NVDA　134.93ドル（-4.60%）</div><h3>エヌビディア</h3><p>規制法案と格下げの二重の悪材料。S&amp;Pは調査の行方次第で追加格下げもあり得るとした。</p></div>
+<div class="card"><div class="k">AMD　475.64ドル（-5.80%）</div><h3>AMD</h3><p>エヌビディアを上回る下落率。マイクロンも3.26%安、ブロードコムも2.71%安と売りが広がった。</p></div>
+<div class="card"><div class="k">MP　40.83ドル（+13.95%）</div><h3>MPマテリアルズ</h3><p>規制強化で米中対立が意識され、レアアース関連に買い。USAレアアースも7.31%上昇した。</p></div>
+</div></div></section>
 <canvas id="wave3"></canvas>
-<section><div class="w"><div class="navy short"><div class="tag">SHORT VERSION</div><h2>要点5つ</h2><ul><li>米主要3指数はそろって4日続伸。S&amp;P500は最高値まで6%以内に戻した。</li><li>米10年債利回りは5.014%。12月9日以来の5%台で、株高と金利上昇が同時に進んだ。</li><li>WTIは81.67ドル。中東での船舶攻撃が供給不安を強めた。</li><li>VIXは16.98へ低下。先週つけた25台から警戒感が大きく和らいだ。</li><li>次の焦点は日本時間23日22時30分の米11月PCE。1月利上げ観測を左右する。</li></ul></div></div></section>
+<div style="height:24px"></div>
+<section class="navy"><div class="container"><h2>Short Version</h2><ul>
+<li>ナスダックは1.08%安。前日までの4日続伸が止まった。</li>
+<li>半導体の輸出規制法案は大統領の署名待ち。</li>
+<li>S&amp;Pがエヌビディアを「AA-」に格下げ、見通しはネガティブ。</li>
+<li>WTIは84.34ドル、米10年債は5.02%。VIXは17.35と小幅上昇。</li>
+<li>今夜はPCEとGDP。クリスマス前で薄商いに注意。</li></ul></div></section>
 <canvas id="wave4"></canvas>
-<section class="navy refs"><div class="w"><div class="tag">REFERENCES</div><h2>参考情報</h2><ul><li><a href="https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html">AP: How major US stock indexes fared 12/21/2026</a></li><li><a href="https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html">CNBC: S&amp;P 500 rises for a fourth session</a></li><li><a href="https://fx.minkabu.jp/news/387776">みんかぶ: 米10年債利回り上昇＝NY債券</a></li><li><a href="https://fx.minkabu.jp/news/387775">みんかぶ: 恐怖指数</a></li><li><a href="https://www.nikkei.com/marketdata/quote/JP10YT/">日本経済新聞: 長期金利10年</a></li><li><a href="https://www.rigzone.com/news/oil_extends_gains_as_supply_risks_mount-21-dec-2026-185368-article">Rigzone/Bloomberg: Oil Extends Gains</a></li><li><a href="https://investrade.com/market-review-december-21-2026/">Investrade: Market Review</a></li><li><a href="https://aktiencheck.de/en/artikel/dow-jones-check-handelsschluss-21-12-2026-boeing-alphabet-salesforce">aktiencheck: Dow Jones Check at Market Close</a></li><li><a href="https://cmsinvestments.substack.com/p/week-ahead-pce-into-a-four-session">Week Ahead: PCE Into a Four-Session Holiday Week</a></li></ul></div></section>
-<footer class="navy"><div class="foot-brand">米国市場 モーニングレポート</div><p>本レポートは公開情報をもとにしたAI生成レポートであり、投資助言ではありません。</p><p>Powered by Cowork · <a href="https://nakaz0415.github.io/nakaz0417/archive.html">Past Reports</a></p><p><img alt="Total Visitors" src="https://visitor-badge.laobi.icu/badge?page_id=nakaz0415.nakaz0417&left_color=%2321344f&right_color=%23b5472a&left_text=Total%20Visitors"></p></footer>
+<section><div class="container refs"><h2>References</h2><ul>
+<li><a href="https://fx.minkabu.jp/news/387884">株探/みんかぶ 米国株概況（12/22終値・個別株）</a></li>
+<li><a href="https://www.zaikei.co.jp/article/20261223/883809.html">財経新聞 22日の米国株</a></li>
+<li><a href="https://www.oanda.jp/lab-education/market_news/kn_2026122301000119/">共同通信 NY株5日ぶり反落</a></li>
+<li><a href="https://fx.minkabu.jp/news/387885">みんかぶ NY債券</a></li>
+<li><a href="https://fx.minkabu.jp/news/387880">みんかぶ NY原油概況</a></li>
+<li><a href="https://fx.minkabu.jp/news/387883">みんかぶ 恐怖指数</a></li>
+<li><a href="https://www.daily.co.jp/society/economics/2026/12/22/0021162045.shtml">共同通信 長期金利（JGB 10年）</a></li>
+<li><a href="https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html">CNBC 米国債利回りとFRB観測</a></li>
+<li><a href="https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947">NBC News 半導体輸出規制</a></li>
+<li><a href="https://aol.com/articles/consumer-confidence-plunges-largest-monthly-162217000.html">AOL 消費者信頼感指数</a></li>
+<li><a href="https://roboforex.com/blog/analysis/pce-data-market-week-ahead-december-21-24/">RoboForex 今週の予定</a></li>
+</ul><p style="font-size:12px;margin-top:12px">米国債は米東部時間16:27時点、VIXは同16:11時点、JGB 10年は12月22日の東京市場終値（2.710%）。</p></div></section>
+<footer class="site-footer"><div class="container"><div class="foot-brand">米国市場 モーニングレポート</div>
+<p>本レポートは公開情報をもとにしたAI生成レポートであり、投資助言ではありません。</p>
+<p style="margin-top:6px;">Powered by Cowork &middot; <a href="https://nakaz0415.github.io/nakaz0417/archive.html">Past Reports</a></p>
+<img src="https://visitor-badge.laobi.icu/badge?page_id=nakaz0415.nakaz0417&left_color=%2321344f&right_color=%23b5472a&left_text=Total%20Visitors" alt="visitor count" style="height:22px; vertical-align:middle; margin-top:8px;">
+</div></footer>
 <script>
 (function() {
   const configs = [
